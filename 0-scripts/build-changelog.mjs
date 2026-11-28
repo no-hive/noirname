@@ -71,6 +71,6 @@ const blocks = [...groups.entries()].map(([key, items]) => {
 });
 
 writeFileSync(
-  'mintlify-docs/changelog.mdx',
+  '5-mintlify-docs/changelog.mdx',
   `---\ntitle: "Changelog"\ndescription: "Release notes for all NoirName modules"\n---\n\n${blocks.join('\n\n')}\n`
 );

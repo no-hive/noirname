@@ -27,6 +27,6 @@ This host reported an empty `os.cpus()` array; the test process used a local Nod
 
 The native compiler's automatic plain-HTTP CRS retrieval was unavailable. Canonical compressed CRS bytes were fetched over HTTPS; all eight complete 4 MiB chunks were independently checked against the SHA-256 constants pinned in the Aztec 5.2.1 source before key generation.
 
-Not performed: live network deployment, end-to-end wallet transaction, proof generation/verification for a real transaction, security audit, or git push. The wallet snippet in `docs/INTEGRATION.md` matches the installed SDK interfaces but has not been exercised against a deployed application.
+Not performed: live network deployment, end-to-end wallet transaction, proof generation/verification for a real transaction, security audit, or git push. The wallet snippet in `app-docs/INTEGRATION.md` matches the installed SDK interfaces but has not been exercised against a deployed application.
 
 The archive contains source and documentation, without toolchain binaries, dependencies or generated deployment artifacts. Rebuild with the pinned toolchain before deployment.

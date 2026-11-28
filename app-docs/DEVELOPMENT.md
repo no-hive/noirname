@@ -19,7 +19,7 @@ npm run test:e2e
 
 `build:aztec` runs `aztec compile --workspace`, copies both processed artifacts and updates the source/artifact manifest. Keep AVM processing and verification-key generation enabled. A bare nargo JSON is not interchangeable with the processed artifact.
 
-To run the included Noir tests with TXE, start `node node_modules/@aztec/txe/dest/bin/index.js` on a free TXE_PORT, then from `contracts/aztec` run `nargo test --package noirname_tests --oracle-resolver http://127.0.0.1:<port> --test-threads 1`. This requires the pinned compiler and compatible native runtime. The 5.2.0 test result and compiler diagnostics are retained in `docs/verification-results.txt` and `docs/alpha-5.2.0/`. Earlier reports remain in the historical verification directories.
+To run the included Noir tests with TXE, start `node node_modules/@aztec/txe/dest/bin/index.js` on a free TXE_PORT, then from `2-aztec-net-contracts` run `nargo test --package noirname_tests --oracle-resolver http://127.0.0.1:<port> --test-threads 1`. This requires the pinned compiler and compatible native runtime. The 5.2.0 test result and compiler diagnostics are retained in `app-docs/verification-results.txt` and `app-docs/alpha-5.2.0/`. Earlier reports remain in the historical verification directories.
 
 ## CI
 

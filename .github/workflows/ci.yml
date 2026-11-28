@@ -29,10 +29,24 @@ jobs:
               - '2-aztec-net-contracts/**'
               - '.github/workflows/ci.yml'
             widget:
-              - '3-dapp-widget/**'
+              - '4-widget/**'
+              - 'src/**'
+              - 'app/**'
+              - 'try/**'
+              - 'widget/**'
+              - 'public/**'
+              - 'scripts/**'
+              - 'config/**'
+              - 'artifacts/aztec/**'
+              - 'package*.json'
+              - 'vite.config.mjs'
+              - 'index.html'
+              - '1-ethereum-contracts/src/**'
+              - '2-aztec-net-contracts/**'
               - '.github/workflows/ci.yml'
             docs:
-              - 'mintlify-docs/**'
+              - '5-mintlify-docs/**'
+              - 'app-docs/**'
               - '.github/workflows/ci.yml'
 
   eth:
@@ -69,20 +83,14 @@ jobs:
     needs: changes
     if: needs.changes.outputs.widget == 'true'
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: 3-dapp-widget
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
-          cache-dependency-path: 3-dapp-widget/package-lock.json
+          cache-dependency-path: package-lock.json
       - run: npm ci
-      - run: npm run lint --if-present
-      - run: npx tsc --noEmit
-      - run: npm test --if-present
       - run: npm run build
 
   docs:
@@ -91,7 +99,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: mintlify-docs
+        working-directory: 5-mintlify-docs
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

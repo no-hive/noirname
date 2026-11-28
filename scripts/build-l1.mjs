@@ -4,7 +4,7 @@ import solc from 'solc';
 const base = path.resolve(import.meta.dirname, '..');
 const l1 = path.join(base, 'node_modules/@aztec/l1-artifacts/l1-contracts');
 const sources = Object.fromEntries(['NamePortal.sol', 'LocalENS.sol', 'TestBridge.sol'].map(name =>
-  [name, { content: fs.readFileSync(path.join(base, 'contracts/l1', name), 'utf8') }]));
+  [name, { content: fs.readFileSync(path.join(base, '1-ethereum-contracts/src', name), 'utf8') }]));
 const output = JSON.parse(solc.compile(JSON.stringify({language:'Solidity', sources, settings:{
   optimizer:{enabled:true,runs:200}, evmVersion:'cancun',
   outputSelection:{'*':{'*':['abi','evm.bytecode.object']}}

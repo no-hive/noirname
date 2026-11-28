@@ -1,6 +1,6 @@
 # Implemented flow — v0.7.2
 
-The supplied FLOW_SPEC.md is preserved unchanged. All decided changes and the proposed UI features are included. English UI, IBM Plex Serif Medium, colored collapsed strips, equal-height panels, horizontal desktop layout and vertical mobile layout remain.
+The flow includes the agreed changes and proposed UI features. English UI, IBM Plex Serif Medium, colored collapsed strips, equal-height panels, horizontal desktop layout and vertical mobile layout remain.
 
 | Screen | Available actions | Result / recovery |
 |---|---|---|

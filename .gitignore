@@ -46,7 +46,7 @@ anvil-state.json
 sandbox-data/
 
 # Mintlify
-mintlify-docs/.mintlify/
+5-mintlify-docs/.mintlify/
 
 # Editors and operating systems
 .DS_Store
@@ -62,3 +62,7 @@ Thumbs.db
 *.log
 tmp/
 .tmp/
+
+# Generated local runtime files
+artifacts/l1/
+public/config.json

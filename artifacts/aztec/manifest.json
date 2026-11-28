@@ -2,19 +2,19 @@
   "aztec": "5.2.0",
   "noir": "1.0.0-beta.25",
   "sha256": {
+    "2-aztec-net-contracts/Nargo.toml": "b5673287402650c9cd7e634697a7136b34d73cbe890508ea062282955994e4ff",
+    "2-aztec-net-contracts/example/Nargo.toml": "c8b8393f73bdee78f539fd8ac79ebfaa43c58fc8076f3a84a8c305943432ae50",
+    "2-aztec-net-contracts/example/src/main.nr": "84fa6f3e8afc85b354a5f290e4021f312cd25e5d95aa58c1c8f7a5839054610a",
+    "2-aztec-net-contracts/registry/Nargo.toml": "0104a45cef03d232de16917aaa5a7aba3d1fd9615e56a8a3f6a32b14012271a9",
+    "2-aztec-net-contracts/registry/src/claim_note.nr": "8b6e2241013cdce921d66e58883a69547367e89d8e8b2ffeca9facdb2628cdd7",
+    "2-aztec-net-contracts/registry/src/hashes.nr": "3bc268f50b2c1ce1ce054686a588d89e39f8a3c559f1e3d62229119a0fd59400",
+    "2-aztec-net-contracts/registry/src/main.nr": "604e4f436dce10c5cb76acdb1073e7c6d25048123877803afded1aacde85ad72",
+    "2-aztec-net-contracts/registry/src/name_note.nr": "8ca1be2d19f75da552fb76417ab4d63cfa96b066ac08b945a5b9998b41f3e98b",
+    "2-aztec-net-contracts/registry/src/witness.nr": "4349a3afe4617f319c7e667fd808c2bcfb1f355222c5d9792ad0129b6e4ff695",
+    "2-aztec-net-contracts/tests/Nargo.toml": "464353e81382091e92aef8f6f78db9008eb20190e716eb6096bc6332bd6b4b72",
+    "2-aztec-net-contracts/tests/src/integration.nr": "5910b0989fe7f3b91eb126189b98e1a51bb6d20dc8476eadfcee171468cadf8f",
+    "2-aztec-net-contracts/tests/src/lib.nr": "e04d23a1148fd9ac0131c03bd9e1ea8ea5f2cb4800ab4f4f6fbe0466f258ba1a",
     "artifacts/aztec/app.json": "67b06908f0cca7ece262540e72a506002ab8e672178f8d7fdcf123391063d7d3",
-    "artifacts/aztec/registry.json": "b456f2bbe4858177fe50ae2e3e1103f050626083cbbcea203157455e777d6431",
-    "contracts/aztec/Nargo.toml": "b5673287402650c9cd7e634697a7136b34d73cbe890508ea062282955994e4ff",
-    "contracts/aztec/example/Nargo.toml": "c8b8393f73bdee78f539fd8ac79ebfaa43c58fc8076f3a84a8c305943432ae50",
-    "contracts/aztec/example/src/main.nr": "84fa6f3e8afc85b354a5f290e4021f312cd25e5d95aa58c1c8f7a5839054610a",
-    "contracts/aztec/registry/Nargo.toml": "0104a45cef03d232de16917aaa5a7aba3d1fd9615e56a8a3f6a32b14012271a9",
-    "contracts/aztec/registry/src/claim_note.nr": "8b6e2241013cdce921d66e58883a69547367e89d8e8b2ffeca9facdb2628cdd7",
-    "contracts/aztec/registry/src/hashes.nr": "3bc268f50b2c1ce1ce054686a588d89e39f8a3c559f1e3d62229119a0fd59400",
-    "contracts/aztec/registry/src/main.nr": "604e4f436dce10c5cb76acdb1073e7c6d25048123877803afded1aacde85ad72",
-    "contracts/aztec/registry/src/name_note.nr": "8ca1be2d19f75da552fb76417ab4d63cfa96b066ac08b945a5b9998b41f3e98b",
-    "contracts/aztec/registry/src/witness.nr": "4349a3afe4617f319c7e667fd808c2bcfb1f355222c5d9792ad0129b6e4ff695",
-    "contracts/aztec/tests/Nargo.toml": "464353e81382091e92aef8f6f78db9008eb20190e716eb6096bc6332bd6b4b72",
-    "contracts/aztec/tests/src/integration.nr": "5910b0989fe7f3b91eb126189b98e1a51bb6d20dc8476eadfcee171468cadf8f",
-    "contracts/aztec/tests/src/lib.nr": "e04d23a1148fd9ac0131c03bd9e1ea8ea5f2cb4800ab4f4f6fbe0466f258ba1a"
+    "artifacts/aztec/registry.json": "b456f2bbe4858177fe50ae2e3e1103f050626083cbbcea203157455e777d6431"
   }
 }
