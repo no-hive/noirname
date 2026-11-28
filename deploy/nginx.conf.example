@@ -1,0 +1,23 @@
+# Serve dist/ after npm run build:public. Put this server behind HTTPS, or add
+# your normal TLS certificate/listen configuration. Do not serve the project root.
+server {
+    listen 8080;
+    server_name _;
+    root /var/www/noirname/dist;
+    index index.html;
+    include /etc/nginx/mime.types;
+    add_header Cross-Origin-Opener-Policy same-origin always;
+    add_header Cross-Origin-Embedder-Policy require-corp always;
+    add_header X-Content-Type-Options nosniff always;
+    location = /embed.js {
+        add_header Cross-Origin-Resource-Policy cross-origin always;
+        add_header Cache-Control "public, max-age=300" always;
+        add_header X-Content-Type-Options nosniff always;
+    }
+    location = /config.json {
+        add_header Cross-Origin-Opener-Policy same-origin always;
+        add_header Cross-Origin-Embedder-Policy require-corp always;
+        add_header Cache-Control no-store always;
+    }
+    location / { try_files $uri $uri/ =404; }
+}
