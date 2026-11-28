@@ -1,0 +1,16 @@
+import './artifacts.mjs';
+import fs from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {root} from './host.mjs';
+import {validateSiteOrigin} from '../src/navigation.mjs';
+const file=`${root}/public/config.json`;
+if(!fs.existsSync(file))throw new Error('Deploy contracts first: npm run deploy.');
+const config=JSON.parse(fs.readFileSync(file,'utf8'));
+if(config.schema!==2||config.portalDeploymentBlock===undefined)throw new Error('This flow requires a v0.7 deployment. Redeploy the portal, registry and ExampleApp together.');
+if(config.local||config.chainId!==1||config.sdkVersion!=='5.2.0')throw new Error('Public build requires the Alpha deployment configuration. Local test accounts cannot be published.');
+const origin=validateSiteOrigin(config.siteOrigin);
+if(!origin.startsWith('https://'))throw new Error('Public build requires an HTTPS NoirName domain.');
+if(process.env.PUBLIC_SITE_ORIGIN&&validateSiteOrigin(process.env.PUBLIC_SITE_ORIGIN)!==origin)throw new Error('PUBLIC_SITE_ORIGIN differs from the deployed configuration.');
+for(const name of ['registry','app','portal'])if(!fs.existsSync(`${root}/public/artifacts/${name}.json`))throw new Error(`Missing ${name} artifact. Complete deployment first.`);
+const result=spawnSync('npm',['run','build'],{cwd:root,stdio:'inherit'});
+process.exit(result.status??1);

@@ -1,0 +1,10 @@
+.noirname-runtime .wallet-test-shell{width:100%;max-width:980px;margin:auto;padding:32px 0}
+.noirname-runtime .test-mode-label{font-size:14px;color:var(--muted);margin:0 0 24px}
+.noirname-runtime .wallet-test-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.noirname-runtime .wallet-test-card{border:2px solid var(--color);border-radius:15px;padding:28px;min-width:0;min-height:350px;background:#1e1b19;display:flex;flex-direction:column;gap:22px}
+.noirname-runtime .wallet-test-card h2{font-size:23px;font-weight:500;margin:0;color:#fff}
+.noirname-runtime .wallet-test-card .address{margin:0;min-height:24px;overflow-wrap:anywhere;user-select:all}
+.noirname-runtime .wallet-test-card .status{margin-top:auto;min-height:48px;max-height:none;overflow:visible}
+.noirname-runtime .wallet-test-card .controls{max-height:none;overflow:visible}
+.noirname-runtime dialog button{border:1px solid #d4ff28;background:#d4ff28;color:#121110;padding:10px 16px;border-radius:7px;cursor:pointer}
+@media(max-width:760px){.noirname-runtime .wallet-test-grid{grid-template-columns:1fr}.noirname-runtime .wallet-test-card{padding:24px}.noirname-runtime .wallet-test-shell{padding:0}}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121110">
+  <meta name="description" content="Try NoirName. A dedicated home for the NoirName application.">
+  <title>Try NoirName</title>
+  
+  
+  
+  <link rel="stylesheet" href="/landing/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <nav class="page-nav" aria-label="Main navigation">
+        <a class="page-link" href="/"><span>ABOUT</span> <span>NOIRNAME</span></a>
+        <a class="page-link" href="/try/" aria-current="page"><span>TRY</span> <span>NOIRNAME <span class="nav-arrow" aria-hidden="true">&gt;</span></span></a>
+      </nav>
+    </header>
+    <main class="try-page">
+      <h1 class="sr-only">Try NoirName</h1>
+      <div class="app-space">
+        <div id="app" data-widget="inline" aria-label="NoirName widget"></div>
+        <noscript>Enable JavaScript to connect your wallet.</noscript>
+      </div>
+      <script type="module" src="/src/entry.mjs"></script>
+      <script type="module" src="/src/landing-size.mjs"></script>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "name": "noirname",
+  "version": "0.7.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "build": "node scripts/build-l1.mjs && vite build",
+    "test": "node scripts/test.mjs",
+    "test:unit": "node --test tests/*.test.mjs",
+    "test:e2e": "node scripts/start.mjs --test",
+    "build:aztec": "node scripts/build-aztec.mjs",
+    "check:network": "node --env-file-if-exists=.env scripts/check-network.mjs",
+    "deploy": "node --env-file-if-exists=.env scripts/deploy-remote.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "build:public": "node --env-file-if-exists=.env scripts/build-public.mjs",
+    "start:wallet-test": "node --env-file-if-exists=.env.wallet-test scripts/start-wallet-test.mjs",
+    "test:wallet-test": "node tests/wallet-test-smoke.mjs",
+    "test:flow": "node --max-old-space-size=384 --experimental-vm-modules tests/ui-flow.mjs"
+  },
+  "dependencies": {
+    "@aztec/accounts": "5.2.0",
+    "@aztec/aztec": "5.2.0",
+    "@aztec/aztec.js": "5.2.0",
+    "@aztec/bb.js": "5.2.0",
+    "@aztec/ethereum": "5.2.0",
+    "@aztec/foundation": "5.2.0",
+    "@aztec/stdlib": "5.2.0",
+    "@aztec/wallet-sdk": "5.2.0",
+    "@aztec/wallets": "5.2.0",
+    "@foundry-rs/anvil": "1.5.1",
+    "@foundry-rs/forge": "1.5.1",
+    "viem": "2.57.5"
+  },
+  "devDependencies": {
+    "happy-dom": "21.0.4",
+    "solc": "0.8.30",
+    "vite": "6.4.1",
+    "vite-plugin-node-polyfills": "0.24.0"
+  }
+}

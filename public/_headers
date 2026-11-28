@@ -1,0 +1,9 @@
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+  X-Content-Type-Options: nosniff
+/embed.js
+  Cross-Origin-Resource-Policy: cross-origin
+  Cache-Control: public, max-age=300
+/config.json
+  Cache-Control: no-store
