@@ -1,0 +1,27 @@
+{
+  "name": "noirname-prototype",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@aztec/foundation": "5.2.1",
+    "@aztec/stdlib": "5.2.1",
+    "@walletconnect/ethereum-provider": "2.26.0",
+    "qrcode": "1.5.4",
+    "viem": "2.57.5"
+  },
+  "devDependencies": {
+    "@aztec/bb.js": "5.2.1",
+    "@types/node": "^24.0.0",
+    "@types/qrcode": "^1.5.6",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vite-plugin-node-polyfills": "^0.28.0"
+  }
+}
