@@ -60,7 +60,7 @@ jobs:
         working-directory: 2-aztec-net-contracts
     steps:
       - uses: actions/checkout@v4
-      # TODO: установить нужную (запиненную) версию Aztec / nargo
+      # TODO: pin the required Aztec / nargo version.
       - run: nargo fmt --check
       - run: nargo compile
       - run: nargo test
@@ -99,7 +99,7 @@ jobs:
           node-version: 22
       - run: npx mint broken-links
 
-  # Единственная required-проверка для branch protection.
+  # The only required check for branch protection.
   gate:
     if: always()
     needs: [changes, eth, aztec, widget, docs]

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Проверка формата Conventional Commits для первой строки сообщения коммита.
+# Validate the Conventional Commits format on the first line of the commit message.
 first_line=$(head -n1 "$1")
 
-# merge/revert/fixup-коммиты пропускаем
+# Skip merge, revert, and fixup commits.
 if echo "$first_line" | grep -qE '^(Merge|Revert|fixup!|squash!)'; then
   exit 0
 fi
@@ -14,13 +14,13 @@ pattern="^(${types})(\((${scopes})\))?(!)?: .+$"
 if ! echo "$first_line" | grep -qE "$pattern"; then
   cat >&2 << MSG
 
-✖ Сообщение коммита не соответствует Conventional Commits:
+✖ Commit message does not follow Conventional Commits:
     $first_line
 
-Формат:  <type>(<scope>): <описание>
+Format:  <type>(<scope>): <description>
 Types:   ${types//|/, }
-Scopes:  ${scopes//|/, }  (scope необязателен)
-Примеры: feat(widget): add claim step
+Scopes:  ${scopes//|/, }  (scope is optional)
+Examples: feat(widget): add claim step
          fix(eth-contracts): check resolver address
          docs: update quickstart
          feat(aztec-contracts)!: change claim message format

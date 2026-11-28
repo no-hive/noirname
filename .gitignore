@@ -1,12 +1,13 @@
-# ── Секреты и окружение ─────────────────────────────
+# Secrets and environment files
 .env
 .env.*
 !.env.example
+!.env.*.example
 *.pem
 *.key
 keystore/
 
-# ── Node / TypeScript (3-dapp-widget, demo, скрипты) ─
+# Node / TypeScript
 node_modules/
 dist/
 build/
@@ -20,16 +21,16 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-# lock-файлы (package-lock.json, pnpm-lock.yaml) НЕ игнорируем: нужны для npm ci в CI
+# Keep lockfiles so CI can use reproducible installs.
 
-# ── Foundry (1-ethereum-contracts) ──────────────────
+# Foundry
 1-ethereum-contracts/out/
 1-ethereum-contracts/cache/
 1-ethereum-contracts/broadcast/**/31337/
 1-ethereum-contracts/broadcast/**/dry-run/
-# lib/ не игнорируем: зависимости подключены как git submodules
+# Keep lib/ because dependencies are tracked as git submodules.
 
-# ── Noir / Aztec (2-aztec-net-contracts) ────────────
+# Noir / Aztec
 2-aztec-net-contracts/target/
 2-aztec-net-contracts/**/target/
 **/codegenCache.json
@@ -38,16 +39,16 @@ crs/
 .aztec/
 pxe_data/
 
-# ── Локальная тест-среда (anvil-форк, Aztec sandbox) ─
+# Local test environments
 anvil-state.json
 .anvil/
 *.anvil.json
 sandbox-data/
 
-# ── Mintlify (mintlify-docs) ────────────────────────
+# Mintlify
 mintlify-docs/.mintlify/
 
-# ── Редакторы и ОС ──────────────────────────────────
+# Editors and operating systems
 .DS_Store
 Thumbs.db
 .idea/
@@ -57,7 +58,7 @@ Thumbs.db
 *.swp
 *~
 
-# ── Логи и временные файлы ──────────────────────────
+# Logs and temporary files
 *.log
 tmp/
 .tmp/

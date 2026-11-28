@@ -9,7 +9,7 @@ const NAMES = {
   widget: 'Widget',
   docs: 'Docs',
 };
-// модули с единой версией (должен совпадать с linked-versions в release-please-config.json)
+// Modules sharing one version (must match linked-versions in release-please-config.json).
 const LINKED = ['eth-contracts', 'aztec-contracts', 'widget'];
 
 const res = await fetch(`https://api.github.com/repos/${repo}/releases?per_page=100`, {
@@ -22,13 +22,13 @@ if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
 
 const releases = (await res.json()).filter((r) => !r.draft);
 
-// MDX строже обычного markdown: { и < ломают сборку
+// MDX is stricter than Markdown: { and < break the build.
 const escapeMdx = (s) => s.replace(/\{/g, '\\{').replace(/</g, '&lt;');
 
 const fmtDate = (iso) =>
   new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 
-// убираем первую строку "## [x.y.z](compare-url) (date)", она дублирует заголовок
+// Remove the first "## [x.y.z](compare-url) (date)" line because it duplicates the heading.
 const cleanBody = (b) => escapeMdx((b ?? '').replace(/^## .*\n+/, '').trim());
 
 const entries = releases.map((r) => {
@@ -41,7 +41,7 @@ const entries = releases.map((r) => {
   };
 });
 
-// связанные модули с одной версией склеиваем в одну запись, остальное — по отдельности
+// Group linked modules with the same version; keep other modules separate.
 const groups = new Map();
 for (const e of entries) {
   const key = LINKED.includes(e.component) ? `linked:${e.version}` : `${e.component}:${e.version}`;
