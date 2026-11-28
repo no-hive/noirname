@@ -1,0 +1,16 @@
+PASS HTTP /
+PASS HTTP /try
+PASS HTTP /try/
+PASS HTTP /app
+PASS HTTP /app/
+PASS HTTP /widget
+PASS HTTP /widget/
+PASS HTTP /embed.js
+PASS HTTP /landing/styles.css
+PASS HTTP /landing/name-painter-green.webp
+PASS HTTP /config.json
+PASS HTTP /artifacts/portal.json
+PASS HTTP /artifacts/registry.json
+PASS HTTP /src/entry.mjs
+PASS Ethereum proxy
+PASS Aztec proxy

@@ -1,0 +1,49 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> noirname@0.7.0 test:e2e
+> node scripts/start.mjs --test
+
+L1 contracts compiled with 0.8.30+commit.73712a01.Emscripten.clang
+Starting isolated Ethereum + Aztec 5.2.0 (local development, no real funds)…
+Deploying NamePortal…
+Deploying private registry…
+Deploying application…
+PASS 1: L1/L2 chain, version and registry agree
+PASS 2: Unwrapped and wrapped ENS owners
+PASS 3: Solidity / SDK content hash equality
+PASS 4: Initialization cannot be repeated
+PASS 5: Wallet-signed file restores a real prepared claim
+PASS 6: Non-owner cannot bridge
+PASS 7: Unregistered name rejected
+PASS 8: Invalid field rejected
+PASS 9: Real Inbox receipt exposes leaf and index
+PASS 10: A pre-send file automatically rediscovers the later mined transaction
+PASS 11: Fresh recovery session restores the actual L1 message by signature
+PASS 12: L1 message available in Aztec
+PASS 13: Incorrect secret cannot claim
+PASS 14: Claim transaction mined
+PASS 15: Wallet discovers private claim
+PASS 16: Widget reads verified names from wallet notes without Ethereum or recovery
+PASS 17: A fresh wallet/PXE session recovers the name from chain without app memory
+PASS 18: L1 message cannot be consumed twice
+PASS 19: Application accepts authorized private claim
+PASS 20: Allowlist proof accepted
+PASS 21: Wrong allowlist path rejected
+PASS 22: One-use action rejects replay with fresh auth nonce
+
+22 end-to-end checks passed against Anvil + Aztec 5.2.0. Local protocol proving disabled by Aztec's local-network mode.
+[12:17:51.220] ERROR: embedded-wallet Error: Error: Invalid tx: Existing nullifier
+    at #sendTx (file:///workspace/scratch/a3ba377b4a25/noirname-release/NoirName/node_modules/@aztec/aztec-node/dest/aztec-node/server.js:733:19)
+    at async AztecNodeService.sendTx (file:///workspace/scratch/a3ba377b4a25/noirname-release/NoirName/node_modules/@aztec/aztec-node/dest/aztec-node/server.js:713:9)
+    at async NodeEmbeddedWallet.sendTx (file:///workspace/scratch/a3ba377b4a25/noirname-release/NoirName/node_modules/@aztec/wallet-sdk/dest/base-wallet/base_wallet.js:384:9)
+    at async ContractFunctionInteraction.send (file:///workspace/scratch/a3ba377b4a25/noirname-release/NoirName/node_modules/@aztec/aztec.js/dest/contract/base_contract_interaction.js:22:16)
+    at async appTransaction (file:///workspace/scratch/a3ba377b4a25/noirname-release/NoirName/src/protocol.mjs:107:19)
+    at async waitForActual (node:assert:646:5)
+    at async strict.rejects (node:assert:769:25)
+    at async runE2E (file:///workspace/scratch/a3ba377b4a25/noirname-release/NoirName/tests/e2e.mjs:56:3)
+    at async file:///workspace/scratch/a3ba377b4a25/noirname-release/NoirName/scripts/start.mjs:42:5
+npm notice
+npm notice New major version of npm available! 11.9.0 -> 12.2.1
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.1
+npm notice To update run: npm install -g npm@12.2.1
+npm notice

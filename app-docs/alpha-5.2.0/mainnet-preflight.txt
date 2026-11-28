@@ -1,0 +1,3 @@
+PASS: Aztec 5.2.0, Ethereum 1, rollup 4248422647, real proofs enabled.
+PASS: private/public RPCs, canonical rollup, Inbox and ENS dependency code. No keys used or transactions sent.
+Browser CORS, wallet compatibility and account funding still require separate checks.

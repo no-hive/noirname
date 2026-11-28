@@ -1,0 +1,145 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> noirname@0.6.0 build
+> node scripts/build-l1.mjs && vite build
+
+L1 contracts compiled with 0.8.30+commit.73712a01.Emscripten.clang
+vite v6.4.1 building for production...
+transforming...
+Module "node_modules/@aztec/accounts/dest/schnorr/private_immutable/lazy.js" tried to import "node_modules/@aztec/accounts/artifacts/SchnorrAccount.json" with no attributes, but it was already imported elsewhere with "type": "json" attributes. Please ensure that import attributes for the same module are always consistent.
+Module "node_modules/@aztec/accounts/dest/schnorr/initializerless/lazy.js" tried to import "node_modules/@aztec/accounts/artifacts/SchnorrInitializerlessAccount.json" with no attributes, but it was already imported elsewhere with "type": "json" attributes. Please ensure that import attributes for the same module are always consistent.
+[plugin vite:resolve] Module "tty" has been externalized for browser compatibility, imported by "<project>/node_modules/colorette/index.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+[plugin vite:resolve] Module "net" has been externalized for browser compatibility, imported by "<project>/node_modules/@aztec/foundation/dest/testing/port_allocator.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "net" has been externalized for browser compatibility, imported by "<project>/node_modules/@aztec/accounts/dest/utils/ssh_agent.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+node_modules/colorette/index.js (15:13): "isatty" is not exported by "__vite-browser-external", imported by "node_modules/colorette/index.js".
+node_modules/colorette/index.js (15:27): "isatty" is not exported by "__vite-browser-external", imported by "node_modules/colorette/index.js".
+✓ 2014 modules transformed.
+rendering chunks...
+dist/app/index.html                                                                                   0.40 kB
+dist/widget/index.html                                                                                0.41 kB
+dist/try/index.html                                                                                   1.80 kB
+dist/index.html                                                                                       2.65 kB
+dist/assets/thread.worker-BlDTM8eN.js                                                                 6.21 kB
+dist/assets/main.worker-BDyAjdrq.js                                                                  10.22 kB
+dist/assets/worker-C2SUuRce.js                                                                      223.13 kB
+dist/assets/noirc_abi_wasm_bg-pjr5bcBV.wasm                                                         816.85 kB
+dist/assets/sqlite3-CsziU1lZ.wasm                                                                 1,058.72 kB
+dist/assets/acvm_js_bg-BcB13jal.wasm                                                              3,635.71 kB
+dist/assets/ui-CRpkt_0t.css                                                                           6.17 kB
+dist/assets/stub_account_contract-DE_iwnqk.js                                                         0.40 kB
+dist/assets/lazy-Brt_sgTZ.js                                                                          0.76 kB
+dist/assets/lazy-DbBQc5-R.js                                                                          0.76 kB
+dist/assets/account_contract-BMex26V_.js                                                              0.87 kB
+dist/assets/preload-helper-BlTxHScW.js                                                                1.11 kB
+dist/assets/lazy-CyXdUheW.js                                                                          1.12 kB
+dist/assets/account_contract-CHTpPMjR.js                                                              1.30 kB
+dist/assets/entry-DxdxnvMU.js                                                                         1.38 kB
+dist/assets/index-Dnu8_6-F.js                                                                         2.00 kB
+dist/assets/sha3-DMqcF2YH.js                                                                          2.90 kB
+dist/assets/ccip-CDC71q3Q.js                                                                          3.04 kB
+dist/assets/standard_contract_data-uDwXEyzp.js                                                        3.83 kB
+dist/assets/lazy-BS0P4B4-.js                                                                          4.21 kB
+dist/assets/utils-C4ALp-pd.js                                                                         4.52 kB
+dist/assets/crypto-DU2OMOLI.js                                                                        4.54 kB
+dist/assets/index-CWqwIplK.js                                                                         5.34 kB
+dist/assets/contract-CefYH_4a.js                                                                      8.22 kB
+dist/assets/serializeSignature-CFuyYM1G.js                                                            8.77 kB
+dist/assets/wallet-BQEhm0B6.js                                                                        9.37 kB
+dist/assets/contract_instance-DuzvBioY.js                                                            11.54 kB
+dist/assets/index-8rE-egQE.js                                                                        18.03 kB
+dist/assets/index-D1nYQheu.js                                                                        18.12 kB
+dist/assets/chain-rla7H5TV.js                                                                        34.69 kB
+dist/assets/secp256k1-Be95xHzk.js                                                                    35.65 kB
+dist/assets/hiding_kernel_to_rollup-BGzm0z3Q.js                                                      51.42 kB
+dist/assets/localBatchGatewayRequest-DihqebIh.js                                                     70.35 kB
+dist/assets/hiding_kernel_to_public-Sdafc19x.js                                                      82.05 kB
+dist/assets/private_kernel_init_simulated-D-N7Bo9t.js                                                89.80 kB
+dist/assets/private_kernel_reset_simulated_64_0_0_0_0_0_0_0_0-C6InBKvw.js                           106.88 kB
+dist/assets/private_kernel_reset_simulated_0_0_64_0_0_0_0_0_0-Cknrgn5q.js                           106.92 kB
+dist/assets/private_kernel_reset_simulated_0_0_0_0_64_0_0_0_0-BCW5hLwf.js                           107.09 kB
+dist/assets/private_kernel_reset_simulated_0_0_0_0_0_64_0_0_0-gA0wY0Rq.js                           114.15 kB
+dist/assets/private_kernel_reset_simulated_4_4_4_4_4_4_0_0_0-BqfMP5M-.js                            119.07 kB
+dist/assets/private_kernel_reset_simulated_0_64_0_0_0_0_0_0_0-CvrT5kVC.js                           125.31 kB
+dist/assets/private_kernel_reset_simulated_0_0_0_64_0_0_0_0_0-D2ZjsuMu.js                           126.86 kB
+dist/assets/private_kernel_reset_simulated_32_32_32_32_16_16_0_0_0-DQPhqA0W.js                      139.99 kB
+dist/assets/private_kernel_inner_simulated-C6EsF4vO.js                                              147.46 kB
+dist/assets/private_kernel_reset_tail_simulated_0_8_0_8_4_0_4_16_8-BT11wY07.js                      149.68 kB
+dist/assets/private_kernel_reset_tail_simulated_4_4_4_4_4_4_4_4_4-DtimNfER.js                       155.06 kB
+dist/assets/private_kernel_reset_tail_simulated_8_8_8_8_8_8_8_8_8-C9AqWkoA.js                       158.30 kB
+dist/assets/private_kernel_reset_tail_simulated_16_16_16_16_16_16_16_16_16-DS6Xs9x3.js              163.88 kB
+dist/assets/contract-instance-registry-DvNFI2TP.js                                                  164.89 kB
+dist/assets/private_kernel_reset_tail_simulated_32_32_32_32_32_32_32_32_32-Cjt8N1vH.js              176.31 kB
+dist/assets/private_kernel_reset_tail_to_public_simulated_0_8_0_8_4_0_4_16_8-BSrOSDa9.js            179.72 kB
+dist/assets/private_kernel_init-PF96k5WU.js                                                         181.30 kB
+dist/assets/private_kernel_reset_tail_to_public_simulated_4_4_4_4_4_4_4_4_4-DaPdBdIx.js             185.04 kB
+dist/assets/private_kernel_reset_tail_to_public_simulated_8_8_8_8_8_8_8_8_8-jSm9_Fbf.js             188.13 kB
+dist/assets/private_kernel_reset_tail_to_public_simulated_16_16_16_16_16_16_16_16_16-CM794rdD.js    193.83 kB
+dist/assets/ui-C7cc4xAp.js                                                                          202.84 kB
+dist/assets/private_kernel_reset_tail_to_public_simulated_32_32_32_32_32_32_32_32_32-CEERCXNy.js    206.92 kB
+dist/assets/private_kernel_reset_tail_simulated-BM4jqhlK.js                                         207.16 kB
+dist/assets/private_kernel_reset_tail_to_public_simulated-CS5X4I5a.js                               239.20 kB
+dist/assets/private_kernel_inner-suMgjnWB.js                                                        375.08 kB
+dist/assets/private_kernel_reset_0_0_0_0_64_0_0_0_0-CYXbWCEq.js                                     376.98 kB
+dist/assets/private_kernel_reset_64_0_0_0_0_0_0_0_0-h6z6mw9z.js                                     403.21 kB
+dist/assets/private_kernel_reset_0_0_64_0_0_0_0_0_0-FzSoSq_k.js                                     406.41 kB
+dist/assets/private_kernel_init_2-5FrUPCB_.js                                                       417.81 kB
+dist/assets/browser-Dc1h8We6.js                                                                     435.41 kB
+dist/assets/HandshakeRegistry-5.0.1-Btd727RY.js                                                     455.00 kB
+dist/assets/ContractInstanceRegistry-D-i4kiW3.js                                                    463.25 kB
+dist/assets/private_kernel_reset_4_4_4_4_4_4_0_0_0-C8QC4xW6.js                                      497.96 kB
+dist/assets/private_kernel_reset_0_0_0_0_0_64_0_0_0-vX6HynDH.js                                     512.16 kB
+dist/assets/FeeJuice-b0s1pFBa.js                                                                    575.35 kB
+dist/assets/private_kernel_reset_tail_0_8_0_8_4_0_4_16_8-BoLKyHhy.js                                593.47 kB
+dist/assets/private_kernel_inner_2-BdULbe-_.js                                                      594.54 kB
+dist/assets/contract_function_interaction-Dy1Yguf3.js                                               604.71 kB
+dist/assets/private_kernel_reset_tail_4_4_4_4_4_4_4_4_4-DGKPAWsy.js                                 636.41 kB
+dist/assets/private_kernel_init_3-DtEzch-E.js                                                       638.21 kB
+dist/assets/private_kernel_reset_0_0_0_64_0_0_0_0_0-Do2JXjAd.js                                     671.85 kB
+dist/assets/private_kernel_reset_0_64_0_0_0_0_0_0_0-XZY0sCAX.js                                     678.83 kB
+dist/assets/private_kernel_reset_tail_8_8_8_8_8_8_8_8_8-D1w4YbIt.js                                 695.05 kB
+dist/assets/SchnorrInitializerlessAccount-B8eC0Xwj.js                                               774.92 kB
+dist/assets/private_kernel_inner_3-wIOTd1c6.js                                                      811.57 kB
+dist/assets/private_kernel_reset_tail_16_16_16_16_16_16_16_16_16-1jGD1Ico.js                        811.78 kB
+dist/assets/private_kernel_reset_32_32_32_32_16_16_0_0_0-djLmc50P.js                                825.22 kB
+dist/assets/private_kernel_reset_tail_to_public_0_8_0_8_4_0_4_16_8-8G6aedwE.js                      934.99 kB
+dist/assets/MultiCallEntrypoint-DBmxVGGa.js                                                         942.01 kB
+dist/assets/private_kernel_reset_tail_to_public_4_4_4_4_4_4_4_4_4-CuYYQWhz.js                       974.83 kB
+dist/assets/private_kernel_reset_tail_to_public_8_8_8_8_8_8_8_8_8-C2HtzUZw.js                     1,033.78 kB
+dist/assets/ContractClassRegistry-CNnVuJ-H.js                                                     1,043.00 kB
+dist/assets/private_kernel_reset_tail_32_32_32_32_32_32_32_32_32-bNUuWQyK.js                      1,049.05 kB
+dist/assets/SimulatedEcdsaAccount-BfhsJykH.js                                                     1,110.87 kB
+dist/assets/SimulatedSchnorrAccount-CuyMjgg5.js                                                   1,113.01 kB
+dist/assets/private_kernel_reset_tail_to_public_16_16_16_16_16_16_16_16_16-DpGLZ7GE.js            1,152.91 kB
+dist/assets/AuthRegistry-BEVkPcSq.js                                                              1,164.97 kB
+dist/assets/private_kernel_reset_tail_to_public_32_32_32_32_32_32_32_32_32-bT5OzDkP.js            1,384.40 kB
+dist/assets/SchnorrAccount-D3awaoW0.js                                                            1,446.63 kB
+dist/assets/EcdsaRAccount-xzooNzOD.js                                                             1,476.56 kB
+dist/assets/EcdsaKAccount-B7YBmOP6.js                                                             1,476.93 kB
+dist/assets/private_kernel_reset_tail-D-Ct7prf.js                                                 1,522.96 kB
+dist/assets/HandshakeRegistry-otLEEpsI.js                                                         1,571.47 kB
+dist/assets/private_kernel_reset_tail_to_public-DrecnQHm.js                                       1,855.24 kB
+dist/assets/barretenberg-threads-cWALLsjt.js                                                      4,094.84 kB
+dist/assets/barretenberg-D3lsYJ-p.js                                                              4,138.97 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 16.26s
+npm notice
+npm notice New major version of npm available! 11.9.0 -> 12.2.1
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.1
+npm notice To update run: npm install -g npm@12.2.1
+npm notice

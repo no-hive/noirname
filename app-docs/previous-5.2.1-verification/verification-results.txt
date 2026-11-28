@@ -1,0 +1,53 @@
+SDK and recovery
+✔ full bytes32 encoding matches the Solidity ABI + SHA-256 >> 8 vector (4.425665ms)
+✔ ordered Merkle paths reconstruct the committed allowlist root (37.993913ms)
+✔ capsules are scoped by app and carry all 10 serialized witness fields (0.6802ms)
+✔ claim selectors differ between independently consumable L1 messages (0.45781ms)
+✔ Recovery encryption round trip, wrong password, tampering and version checks (215.834199ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 967.552771
+
+
+L1
+L1 contracts compiled with 0.8.30+commit.73712a01.Emscripten.clang
+L1 unit checks passed: initialization, field boundaries, wrapped/unwrapped ownership, ownership change, both entry points.
+
+
+HTTP/RPC
+PASS HTTP /
+PASS HTTP /widget/
+PASS HTTP /config.json
+PASS HTTP /artifacts/portal.json
+PASS HTTP /artifacts/registry.json
+PASS HTTP /src/ui.mjs
+PASS Ethereum proxy
+PASS Aztec proxy
+
+
+End-to-end
+PASS 1: L1/L2 chain, version and registry agree
+PASS 2: Unwrapped and wrapped ENS owners
+PASS 3: Solidity / SDK content hash equality
+PASS 4: Initialization cannot be repeated
+PASS 5: Non-owner cannot bridge
+PASS 6: Unregistered name rejected
+PASS 7: Invalid field rejected
+PASS 8: Real Inbox receipt exposes leaf and index
+PASS 9: L1 message available in Aztec
+PASS 10: Incorrect secret cannot claim
+PASS 11: Claim transaction mined
+PASS 12: Wallet discovers private claim
+PASS 13: L1 message cannot be consumed twice
+PASS 14: Application accepts authorized private claim
+PASS 15: Allowlist proof accepted
+PASS 16: Wrong allowlist path rejected
+PASS 17: One-use action rejects replay with fresh auth nonce
+17 end-to-end checks passed against Anvil + Aztec 5.2.1. Local protocol proving disabled by Aztec's local-network mode.
+
+Build: Vite production build passed. See VERIFICATION.md for scope and limitations.

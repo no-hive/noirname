@@ -1,0 +1,22 @@
+✔ New names always use the configured NoirName /app, including an external host context (0.974063ms)
+✔ Canonical domain rejects credentials, paths, unsafe schemes and non-local HTTP (0.435475ms)
+✔ Embed launcher uses the script host from a foreign website, with no opener or wallet access (4.297303ms)
+✔ Manual mount keeps registration host fixed and inserts labels as text (1.108602ms)
+✔ Try mounts the real wallet widget inline instead of showing a launch link (0.667779ms)
+✔ full bytes32 encoding matches the Solidity ABI + SHA-256 >> 8 vector (7.2748ms)
+✔ ordered Merkle paths reconstruct the committed allowlist root (33.38415ms)
+✔ capsules are scoped by app and carry all 10 serialized witness fields (0.760777ms)
+✔ claim selectors differ between independently consumable L1 messages (0.419722ms)
+✔ Alpha preflight rejects wrong protocol, chain, simulated proofs and replaced node addresses (1.093871ms)
+✔ Alpha preflight accepts matching Ethereum and Aztec state without a signer (0.812904ms)
+✔ Alpha preflight rejects wrong Ethereum chain and empty dependencies (0.565158ms)
+✔ Alpha preflight detects canonical rollup, Inbox and version upgrades before deployment (0.918641ms)
+✔ Recovery encryption round trip, wrong password, tampering and version checks (209.328796ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1099.911654

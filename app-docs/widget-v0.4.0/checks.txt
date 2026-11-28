@@ -1,0 +1,61 @@
+=== unit.log ===
+✔ New names always use the configured NoirName /app, including an external host context (1.096595ms)
+✔ Canonical domain rejects credentials, paths, unsafe schemes and non-local HTTP (0.432531ms)
+✔ Embed launcher uses the script host from a foreign website, with no opener or wallet access (2.110027ms)
+✔ Manual mount keeps registration host fixed and inserts labels as text (0.930669ms)
+✔ full bytes32 encoding matches the Solidity ABI + SHA-256 >> 8 vector (3.94117ms)
+✔ ordered Merkle paths reconstruct the committed allowlist root (36.961503ms)
+✔ capsules are scoped by app and carry all 10 serialized witness fields (0.643223ms)
+✔ claim selectors differ between independently consumable L1 messages (0.612367ms)
+✔ Alpha preflight rejects wrong protocol, chain, simulated proofs and replaced node addresses (1.644938ms)
+✔ Alpha preflight accepts matching Ethereum and Aztec state without a signer (0.940884ms)
+✔ Alpha preflight rejects wrong Ethereum chain and empty dependencies (0.69523ms)
+✔ Alpha preflight detects canonical rollup, Inbox and version upgrades before deployment (0.97824ms)
+✔ Recovery encryption round trip, wrong password, tampering and version checks (249.490974ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 985.35298
+
+
+=== http-final.log ===
+PASS HTTP /
+PASS HTTP /try
+PASS HTTP /try/
+PASS HTTP /app
+PASS HTTP /app/
+PASS HTTP /widget
+PASS HTTP /widget/
+PASS HTTP /embed.js
+PASS HTTP /landing/styles.css
+PASS HTTP /landing/name-painter-green.webp
+PASS HTTP /config.json
+PASS HTTP /artifacts/portal.json
+PASS HTTP /artifacts/registry.json
+PASS HTTP /src/ui.mjs
+PASS Ethereum proxy
+PASS Aztec proxy
+
+
+=== public-guard.log ===
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> noirname@0.4.0 build:public
+> node --env-file-if-exists=.env scripts/build-public.mjs
+
+.env not found. Continuing without it.
+file://<project>/scripts/build-public.mjs:9
+if(config.local||config.chainId!==1||config.sdkVersion!=='5.2.0')throw new Error('Public build requires the Alpha deployment configuration. Local test accounts cannot be published.');
+                                                                       ^
+
+Error: Public build requires the Alpha deployment configuration. Local test accounts cannot be published.
+    at file://<project>/scripts/build-public.mjs:9:72
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.19.0

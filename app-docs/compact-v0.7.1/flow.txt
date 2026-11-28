@@ -1,0 +1,21 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> noirname@0.7.1 test:flow
+> node --max-old-space-size=384 --experimental-vm-modules tests/ui-flow.mjs
+
+(node:18) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS UI 1: Empty widget uses only Aztec and sends new names to our App
+PASS UI 2: Connection request waits for Open wallet; Backup is outside the five steps
+Error
+PASS UI 3: Invalid names stay at Check and completed steps open read-only
+PASS UI 4: Recovery downloads immediately after signing and repeated downloads reuse the key
+PASS UI 5: Send advances to live claim status with one transaction and an outdated snapshot indication
+Error
+PASS UI 6: A rejected claim stays on Claim; retry reaches Verified without another L1 send
+Error
+PASS UI 7: Fresh widget reads wallet names, handles rejected confirmation and rereads after Done
+PASS UI 8: Upload from the first screen resumes Send; cancelling a different process keeps the current one
+PASS UI 9: Imported claimed flags are rechecked in Aztec and an existing wallet claim skips a new transaction
+PASS UI 10: Multi-name Upload chooses a name and only switches the active process after confirmation
+10 DOM flow scenarios passed (mock wallet/network boundaries).

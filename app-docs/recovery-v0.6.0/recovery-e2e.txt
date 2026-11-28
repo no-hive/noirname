@@ -1,0 +1,36 @@
+L1 contracts compiled with 0.8.30+commit.73712a01.Emscripten.clang
+Starting isolated Ethereum + Aztec 5.2.0 (local development, no real funds)…
+Deploying NamePortal…
+Deploying private registry…
+Deploying application…
+PASS 1: L1/L2 chain, version and registry agree
+PASS 2: Unwrapped and wrapped ENS owners
+PASS 3: Solidity / SDK content hash equality
+PASS 4: Initialization cannot be repeated
+PASS 5: Wallet-signed file restores a real prepared claim
+PASS 6: Non-owner cannot bridge
+PASS 7: Unregistered name rejected
+PASS 8: Invalid field rejected
+PASS 9: Real Inbox receipt exposes leaf and index
+PASS 10: Fresh recovery session restores the actual L1 message by signature
+PASS 11: L1 message available in Aztec
+PASS 12: Incorrect secret cannot claim
+PASS 13: Claim transaction mined
+PASS 14: Wallet discovers private claim
+PASS 15: L1 message cannot be consumed twice
+PASS 16: Application accepts authorized private claim
+PASS 17: Allowlist proof accepted
+PASS 18: Wrong allowlist path rejected
+PASS 19: One-use action rejects replay with fresh auth nonce
+
+19 end-to-end checks passed against Anvil + Aztec 5.2.0. Local protocol proving disabled by Aztec's local-network mode.
+[10:56:26.321] ERROR: embedded-wallet Error: Error: Invalid tx: Existing nullifier
+    at #sendTx (file://<project>/node_modules/@aztec/aztec-node/dest/aztec-node/server.js:733:19)
+    at async AztecNodeService.sendTx (file://<project>/node_modules/@aztec/aztec-node/dest/aztec-node/server.js:713:9)
+    at async NodeEmbeddedWallet.sendTx (file://<project>/node_modules/@aztec/wallet-sdk/dest/base-wallet/base_wallet.js:384:9)
+    at async ContractFunctionInteraction.send (file://<project>/node_modules/@aztec/aztec.js/dest/contract/base_contract_interaction.js:22:16)
+    at async appTransaction (file://<project>/src/protocol.mjs:104:19)
+    at async waitForActual (node:assert:646:5)
+    at async strict.rejects (node:assert:769:25)
+    at async runE2E (file://<project>/tests/e2e.mjs:46:3)
+    at async file://<project>/scripts/start.mjs:42:5

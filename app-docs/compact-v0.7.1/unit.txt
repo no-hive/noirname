@@ -1,0 +1,50 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> noirname@0.7.1 test
+> node scripts/test.mjs --suite unit
+
+✔ New names always use the configured NoirName /app, including an external host context (1.327472ms)
+✔ Canonical domain rejects credentials, paths, unsafe schemes and non-local HTTP (0.991755ms)
+✔ Embed launcher uses the script host from a foreign website, with no opener or wallet access (2.046764ms)
+✔ Manual mount keeps registration host fixed and inserts labels as text (0.987329ms)
+✔ Try mounts the real wallet widget inline instead of showing a launch link (0.402946ms)
+✔ Return targets cannot become arbitrary open redirects (0.932808ms)
+✔ full bytes32 encoding matches the Solidity ABI + SHA-256 >> 8 vector (3.351393ms)
+✔ ordered Merkle paths reconstruct the committed allowlist root (34.234172ms)
+✔ capsules are scoped by app and carry all 10 serialized witness fields (0.642429ms)
+✔ claim selectors differ between independently consumable L1 messages (0.477446ms)
+✔ Try matches About at the current width and updates after a resize (28.985965ms)
+✔ Unavailable About page leaves the CSS fallback usable (7.67982ms)
+✔ Wallet private notes recover ASCII, Unicode and multi-chunk names without recovery secrets (231.364462ms)
+✔ Labels are bound to the actual claim namehash before display; corrupt or missing notes are ignored (2.326658ms)
+✔ Alpha preflight rejects wrong protocol, chain, simulated proofs and replaced node addresses (1.155147ms)
+✔ Alpha preflight accepts matching Ethereum and Aztec state without a signer (0.618975ms)
+✔ Alpha preflight rejects wrong Ethereum chain and empty dependencies (0.417857ms)
+✔ Alpha preflight detects canonical rollup, Inbox and version upgrades before deployment (0.613857ms)
+✔ Pre-send recovery scans through an uncached tip, including a transaction mined just now (3.186018ms)
+✔ Known transaction hash waits for that receipt and never attempts a fresh event scan (0.721165ms)
+✔ Pending recovery skips unrelated portal calldata and retains a matching unmined hash (1.452306ms)
+✔ Wallet signature encrypts recovery and the same wallet restores it after a fresh signature (38.921348ms)
+✔ Wrong wallet/domain/deployment are rejected before asking for a signature (10.362374ms)
+✔ Ciphertext, header and IV tampering fail; legacy password files have a clear format error (13.451569ms)
+✔ Skip keeps prepared, sent and claimed progress in memory without signing or persisting (0.792811ms)
+✔ Download signs once, cached updates reuse the key, and a new page unlocks by signature (13.62789ms)
+✔ Cancelled signing does not enable recovery and Skip still works (0.708196ms)
+✔ Import resumes saved progress, merges without downgrading and rejects invalid data atomically (12.951881ms)
+✔ Preview and cancelling a process switch leave the active vault and disk unchanged (15.432146ms)
+✔ Downloaded snapshot captures click-time records even if progress advances while signing (8.318002ms)
+✔ Wallet test is opt-in, loopback-only and cannot accept mainnet configuration (1.868601ms)
+✔ MetaMask adds/switches only chain 31337 and requests user account approval (1.572644ms)
+✔ Signing happens through the provider and chain/account changes stop sending (5.115951ms)
+✔ No transaction is sent after cancellation and non-Anvil RPCs are rejected (0.530434ms)
+✔ Azguard verifies the channel and requests ONLY read-account capabilities (1.306621ms)
+✔ Azguard cancellation, denied accounts and wrong/mainnet chain close the connection (5.127167ms)
+✔ Azguard accepts a permitted account list when the optional canGet flag is omitted (0.432319ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1053.705265

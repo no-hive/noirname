@@ -1,0 +1,35 @@
+✔ New names always use the configured NoirName /app, including an external host context (1.040328ms)
+✔ Canonical domain rejects credentials, paths, unsafe schemes and non-local HTTP (0.413712ms)
+✔ Embed launcher uses the script host from a foreign website, with no opener or wallet access (3.449008ms)
+✔ Manual mount keeps registration host fixed and inserts labels as text (1.758344ms)
+✔ Try mounts the real wallet widget inline instead of showing a launch link (0.478991ms)
+✔ full bytes32 encoding matches the Solidity ABI + SHA-256 >> 8 vector (3.699095ms)
+✔ ordered Merkle paths reconstruct the committed allowlist root (30.016037ms)
+✔ capsules are scoped by app and carry all 10 serialized witness fields (0.814174ms)
+✔ claim selectors differ between independently consumable L1 messages (0.503356ms)
+✔ Alpha preflight rejects wrong protocol, chain, simulated proofs and replaced node addresses (1.867654ms)
+✔ Alpha preflight accepts matching Ethereum and Aztec state without a signer (0.936186ms)
+✔ Alpha preflight rejects wrong Ethereum chain and empty dependencies (0.717905ms)
+✔ Alpha preflight detects canonical rollup, Inbox and version upgrades before deployment (0.926154ms)
+✔ Wallet signature encrypts recovery and the same wallet restores it after a fresh signature (34.784941ms)
+✔ Wrong wallet/domain/deployment are rejected before asking for a signature (6.255471ms)
+✔ Ciphertext, header and IV tampering fail; legacy password files have a clear format error (8.861175ms)
+✔ Skip keeps prepared, sent and claimed progress in memory without signing or persisting (0.52141ms)
+✔ Download signs once, cached updates reuse the key, and a new page unlocks by signature (7.893096ms)
+✔ Cancelled signing does not enable recovery and Skip still works (0.439501ms)
+✔ Import resumes saved progress, merges without downgrading and rejects invalid data atomically (20.737804ms)
+✔ Wallet test is opt-in, loopback-only and cannot accept mainnet configuration (2.082935ms)
+✔ MetaMask adds/switches only chain 31337 and requests user account approval (2.024336ms)
+✔ Signing happens through the provider and chain/account changes stop sending (1.956334ms)
+✔ No transaction is sent after cancellation and non-Anvil RPCs are rejected (0.680878ms)
+✔ Azguard verifies the channel and requests ONLY read-account capabilities (1.42023ms)
+✔ Azguard cancellation, denied accounts and wrong/mainnet chain close the connection (0.653217ms)
+✔ Azguard accepts a permitted account list when the optional canGet flag is omitted (0.515639ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1112.731926

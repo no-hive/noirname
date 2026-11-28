@@ -1,0 +1,2 @@
+PASS: test UI/config, local Aztec metadata-only probe, real Anvil transaction/hash/mined receipt; no Aztec transactions.
+PASS: normal development mode has no test configuration and selects the regular app.

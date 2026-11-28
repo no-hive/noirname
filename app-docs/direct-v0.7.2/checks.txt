@@ -1,0 +1,58 @@
+✔ full bytes32 encoding matches the Solidity ABI + SHA-256 >> 8 vector (4.110363ms)
+✔ ordered Merkle paths reconstruct the committed allowlist root (33.097973ms)
+✔ capsules are scoped by app and carry all 10 serialized witness fields (0.765321ms)
+✔ claim selectors differ between independently consumable L1 messages (0.423222ms)
+✔ Try matches About at the current width and updates after a resize (29.177237ms)
+✔ Unavailable About page leaves the CSS fallback usable (4.615179ms)
+✔ Wallet private notes recover ASCII, Unicode and multi-chunk names without recovery secrets (233.485067ms)
+✔ Labels are bound to the actual claim namehash before display; corrupt or missing notes are ignored (7.245348ms)
+✔ Alpha preflight rejects wrong protocol, chain, simulated proofs and replaced node addresses (1.311149ms)
+✔ Alpha preflight accepts matching Ethereum and Aztec state without a signer (0.632209ms)
+✔ Alpha preflight rejects wrong Ethereum chain and empty dependencies (0.45521ms)
+✔ Alpha preflight detects canonical rollup, Inbox and version upgrades before deployment (0.682725ms)
+✔ Pre-send recovery scans through an uncached tip, including a transaction mined just now (2.605521ms)
+✔ Known transaction hash waits for that receipt and never attempts a fresh event scan (0.497475ms)
+✔ Pending recovery skips unrelated portal calldata and retains a matching unmined hash (1.229915ms)
+✔ Wallet signature encrypts recovery and the same wallet restores it after a fresh signature (38.64143ms)
+✔ Wrong wallet/domain/deployment are rejected before asking for a signature (8.129498ms)
+✔ Ciphertext, header and IV tampering fail; legacy password files have a clear format error (18.519747ms)
+✔ Skip keeps prepared, sent and claimed progress in memory without signing or persisting (0.93662ms)
+✔ Download signs once, cached updates reuse the key, and a new page unlocks by signature (19.667073ms)
+✔ Cancelled signing does not enable recovery and Skip still works (0.621262ms)
+✔ Import resumes saved progress, merges without downgrading and rejects invalid data atomically (14.800955ms)
+✔ Preview and cancelling a process switch leave the active vault and disk unchanged (13.401925ms)
+✔ Downloaded snapshot captures click-time records even if progress advances while signing (11.259941ms)
+✔ Wallet test is opt-in, loopback-only and cannot accept mainnet configuration (1.197126ms)
+✔ MetaMask adds/switches only chain 31337 and requests user account approval (1.149022ms)
+✔ Signing happens through the provider and chain/account changes stop sending (2.070237ms)
+✔ No transaction is sent after cancellation and non-Anvil RPCs are rejected (0.37352ms)
+✔ Azguard verifies the channel and requests ONLY read-account capabilities (1.413426ms)
+✔ Azguard cancellation, denied accounts and wrong/mainnet chain close the connection (0.612755ms)
+✔ Azguard accepts a permitted account list when the optional canGet flag is omitted (0.362192ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1134.031324
+Error
+(node:114) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS UI 1: Extension rejection stays on the single-button connection step without an app warning
+PASS UI 2: Empty widget uses only Aztec and sends new names to our App
+PASS UI 3: One Use wallet extension button connects directly; no Activity or preliminary dialog
+Error
+PASS UI 4: Invalid names stay at Check and completed steps open read-only
+PASS UI 5: Recovery downloads immediately after signing and repeated downloads reuse the key
+PASS UI 6: Send advances to live claim status with one transaction and an outdated snapshot indication
+Error
+PASS UI 7: A rejected claim stays on Claim; retry reaches Verified without another L1 send
+Error
+PASS UI 8: Fresh widget reads wallet names, handles rejected confirmation and rereads after Done
+PASS UI 9: Upload from the first screen resumes Send; cancelling a different process keeps the current one
+PASS UI 10: Imported claimed flags are rechecked in Aztec and an existing wallet claim skips a new transaction
+PASS UI 11: Multi-name Upload chooses a name and only switches the active process after confirmation
+11 DOM flow scenarios passed (mock wallet/network boundaries).
+

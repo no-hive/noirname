@@ -1,0 +1,64 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> noirname@0.7.0 test
+> node scripts/test.mjs --suite unit
+
+✔ New names always use the configured NoirName /app, including an external host context (2.265524ms)
+✔ Canonical domain rejects credentials, paths, unsafe schemes and non-local HTTP (1.908796ms)
+✔ Embed launcher uses the script host from a foreign website, with no opener or wallet access (6.508373ms)
+✔ Manual mount keeps registration host fixed and inserts labels as text (2.180426ms)
+✔ Try mounts the real wallet widget inline instead of showing a launch link (3.520625ms)
+✔ Return targets cannot become arbitrary open redirects (3.34471ms)
+✔ full bytes32 encoding matches the Solidity ABI + SHA-256 >> 8 vector (7.796132ms)
+✔ ordered Merkle paths reconstruct the committed allowlist root (101.533993ms)
+✔ capsules are scoped by app and carry all 10 serialized witness fields (9.01714ms)
+✔ claim selectors differ between independently consumable L1 messages (1.162936ms)
+✔ Wallet private notes recover ASCII, Unicode and multi-chunk names without recovery secrets (366.763059ms)
+✔ Labels are bound to the actual claim namehash before display; corrupt or missing notes are ignored (4.409292ms)
+✔ Alpha preflight rejects wrong protocol, chain, simulated proofs and replaced node addresses (15.006862ms)
+✔ Alpha preflight accepts matching Ethereum and Aztec state without a signer (2.410575ms)
+✔ Alpha preflight rejects wrong Ethereum chain and empty dependencies (2.035435ms)
+✔ Alpha preflight detects canonical rollup, Inbox and version upgrades before deployment (2.733229ms)
+✔ Pre-send recovery scans through an uncached tip, including a transaction mined just now (4.795803ms)
+✔ Known transaction hash waits for that receipt and never attempts a fresh event scan (0.654747ms)
+✔ Pending recovery skips unrelated portal calldata and retains a matching unmined hash (1.794233ms)
+✔ Wallet signature encrypts recovery and the same wallet restores it after a fresh signature (100.8948ms)
+✔ Wrong wallet/domain/deployment are rejected before asking for a signature (11.98186ms)
+✔ Ciphertext, header and IV tampering fail; legacy password files have a clear format error (25.958237ms)
+✔ Skip keeps prepared, sent and claimed progress in memory without signing or persisting (2.077825ms)
+✔ Download signs once, cached updates reuse the key, and a new page unlocks by signature (32.901451ms)
+✔ Cancelled signing does not enable recovery and Skip still works (1.352983ms)
+✔ Import resumes saved progress, merges without downgrading and rejects invalid data atomically (19.466788ms)
+✔ Preview and cancelling a process switch leave the active vault and disk unchanged (17.837586ms)
+✔ Downloaded snapshot captures click-time records even if progress advances while signing (9.620415ms)
+✔ Wallet test is opt-in, loopback-only and cannot accept mainnet configuration (3.358402ms)
+✔ MetaMask adds/switches only chain 31337 and requests user account approval (2.358138ms)
+✔ Signing happens through the provider and chain/account changes stop sending (2.26139ms)
+✔ No transaction is sent after cancellation and non-Anvil RPCs are rejected (0.557348ms)
+✔ Azguard verifies the channel and requests ONLY read-account capabilities (2.344085ms)
+✔ Azguard cancellation, denied accounts and wrong/mainnet chain close the connection (1.353251ms)
+✔ Azguard accepts a permitted account list when the optional canGet flag is omitted (1.56635ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3142.301847
+(node:109) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS UI 1: Empty widget uses only Aztec and sends new names to our App
+PASS UI 2: Connection request waits for Open wallet; Backup is outside the five steps
+Error
+PASS UI 3: Invalid names stay at Check and completed steps open read-only
+PASS UI 4: Recovery downloads immediately after signing and repeated downloads reuse the key
+PASS UI 5: Send advances to live claim status with one transaction and an outdated snapshot indication
+Error
+PASS UI 6: A rejected claim stays on Claim; retry reaches Verified without another L1 send
+Error
+PASS UI 7: Fresh widget reads wallet names, handles rejected confirmation and rereads after Done
+PASS UI 8: Upload from the first screen resumes Send; cancelling a different process keeps the current one
+PASS UI 9: Imported claimed flags are rechecked in Aztec and an existing wallet claim skips a new transaction
+PASS UI 10: Multi-name Upload chooses a name and only switches the active process after confirmation
+10 DOM flow scenarios passed (mock wallet/network boundaries).

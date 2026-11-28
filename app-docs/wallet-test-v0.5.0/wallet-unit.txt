@@ -1,0 +1,29 @@
+✔ New names always use the configured NoirName /app, including an external host context (0.788911ms)
+✔ Canonical domain rejects credentials, paths, unsafe schemes and non-local HTTP (0.303673ms)
+✔ Embed launcher uses the script host from a foreign website, with no opener or wallet access (1.502306ms)
+✔ Manual mount keeps registration host fixed and inserts labels as text (0.820523ms)
+✔ Try mounts the real wallet widget inline instead of showing a launch link (0.320645ms)
+✔ full bytes32 encoding matches the Solidity ABI + SHA-256 >> 8 vector (3.523572ms)
+✔ ordered Merkle paths reconstruct the committed allowlist root (32.734033ms)
+✔ capsules are scoped by app and carry all 10 serialized witness fields (0.671872ms)
+✔ claim selectors differ between independently consumable L1 messages (0.482149ms)
+✔ Alpha preflight rejects wrong protocol, chain, simulated proofs and replaced node addresses (1.073221ms)
+✔ Alpha preflight accepts matching Ethereum and Aztec state without a signer (0.629688ms)
+✔ Alpha preflight rejects wrong Ethereum chain and empty dependencies (0.437686ms)
+✔ Alpha preflight detects canonical rollup, Inbox and version upgrades before deployment (0.642146ms)
+✔ Recovery encryption round trip, wrong password, tampering and version checks (197.537913ms)
+✔ Wallet test is opt-in, loopback-only and cannot accept mainnet configuration (1.973269ms)
+✔ MetaMask adds/switches only chain 31337 and requests user account approval (1.854855ms)
+✔ Signing happens through the provider and chain/account changes stop sending (1.844985ms)
+✔ No transaction is sent after cancellation and non-Anvil RPCs are rejected (0.480961ms)
+✔ Azguard verifies the channel and requests ONLY read-account capabilities (1.470845ms)
+✔ Azguard cancellation, denied accounts and wrong/mainnet chain close the connection (1.209361ms)
+✔ Azguard accepts a permitted account list when the optional canGet flag is omitted (0.494849ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 970.606701

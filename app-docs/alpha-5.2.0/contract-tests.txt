@@ -1,0 +1,35 @@
+Cloning into '/root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.0'...
+warning: refs/tags/v5.2.0 6ba880a77bfb6417c4ad877a4d34a458e31c759f is not a commit!
+Cloning into '/root/nargo/github.com/noir-lang/poseidon/v0.3.0'...
+Cloning into '/root/nargo/github.com/AztecProtocol/aztec-packages/v5.2.0'...
+warning: refs/tags/v5.2.0 f323b4d68278eeb3c6b444f93e5577d601a6bf2c is not a commit!
+Updating files:  94% (14904/15714)
+Updating files:  95% (14929/15714)
+Updating files:  96% (15086/15714)
+Updating files:  97% (15243/15714)
+Updating files:  98% (15400/15714)
+Updating files:  99% (15557/15714)
+Updating files: 100% (15714/15714)
+Updating files: 100% (15714/15714), done.
+Cloning into '/root/nargo/github.com/noir-lang/sha256/v0.3.0'...
+[noirname_tests] Running 19 test functions
+[noirname_tests] Testing domain_separation ... ok
+[noirname_tests] Testing full_namehash_is_committed ... ok
+[noirname_tests] Testing ordered_membership_tree ... ok
+[noirname_tests] Testing rejects_truncated_leaf_index ... ok
+[noirname_tests] Testing integration::allowlist_accepts_member ... ok
+[noirname_tests] Testing integration::allowlist_rejects_nonmember ... ok
+[noirname_tests] Testing integration::another_account_cannot_use_owners_claim ... ok
+[noirname_tests] Testing integration::app_requires_holder_authwit ... ok
+[noirname_tests] Testing integration::authorized_app_can_check_claim ... ok
+[noirname_tests] Testing integration::claim_note_discovered_and_reusable ... ok
+[noirname_tests] Testing integration::fresh_authwit_does_not_bypass_one_use_rule ... ok
+[noirname_tests] Testing integration::permits_new_action_scope ... ok
+[noirname_tests] Testing integration::pseudonym_stable_with_fresh_authorizations ... ok
+[noirname_tests] Testing integration::rejects_repeated_action ... ok
+[noirname_tests] Testing integration::rejects_same_message_twice ... ok
+[noirname_tests] Testing integration::rejects_wrong_namehash ... ok
+[noirname_tests] Testing integration::rejects_wrong_portal ... ok
+[noirname_tests] Testing integration::rejects_wrong_secret ... ok
+[noirname_tests] Testing integration::witness_cannot_forge_a_note ... ok
+[noirname_tests] 19 tests passed

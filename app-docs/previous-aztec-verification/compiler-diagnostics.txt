@@ -1,0 +1,1171 @@
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+warning: Return variable contains a constant value
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+    │
+166 │     let context_finish = quote { self.context.finish() };
+    │                                  --------------------- This variable contains a value which is constrained to be a constant. Consider removing this value as additional return values increase proving/verification time
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:166:34
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: NoirNameRegistry::assert_has_claim
+              at registry/src/main.nr:61:17
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::assert_has_claim
+              at registry/src/main.nr:61:17
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+    │
+173 │     let maybe_hinted_notes = unsafe { get_notes_internal(storage_slot, options) };
+    │                                       ----------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::assert_has_claim
+              at registry/src/main.nr:61:17
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:158:21
+      4: PrivateSet<Note, &mut PrivateContext>::get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/private_set.nr:339:9
+      5: get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: NoirNameRegistry::assert_in_set
+              at registry/src/main.nr:73:31
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+    │
+173 │     let maybe_hinted_notes = unsafe { get_notes_internal(storage_slot, options) };
+    │                                       ----------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::assert_in_set
+              at registry/src/main.nr:73:31
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:158:21
+      4: PrivateSet<Note, &mut PrivateContext>::get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/private_set.nr:339:9
+      5: get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::assert_in_set
+              at registry/src/main.nr:73:31
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+    │
+328 │         let nullifier_exists = unsafe { check_nullifier_exists(nullifier) };
+    │                                         --------------------------------- There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: NoirNameRegistry::claim
+              at registry/src/main.nr:44:13
+      2: PublicImmutable<T, &mut PrivateContext>::read
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+
+bug: Brillig function call isn't properly covered by a manual constraint
+     ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+     │  
+1184 │ ╭             call_private_function_internal(
+1185 │ │                 contract_address,
+1186 │ │                 function_selector,
+1187 │ │                 args_hash,
+1188 │ │                 start_side_effect_counter,
+1189 │ │                 is_static_call,
+1190 │ │             )
+     │ ╰─────────────' This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+     │  
+     = Call stack:
+        1: NoirNameRegistry::claim
+               at registry/src/main.nr:52:9
+        2: NoteMessage<Note>::deliver
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_message.nr:55:9
+        3: NoteMessage<Note>::deliver_to
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_message.nr:82:9
+        4: do_private_message_delivery
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:81:9
+        5: do_onchain_private_message_delivery
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:122:19
+        6: derive_log_tag
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag.nr:30:18
+        7: Option<T>::map_or_else
+               at std/option.nr:94:13
+        8: derive_log_tag
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag.nr:31:12
+        9: default_tag_secret_source
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag.nr:45:5
+       10: existing_handshake_secrets_or_else
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag_derivation.nr:89:5
+       11: Option<T>::map_or_else
+               at std/option.nr:94:13
+       12: default_tag_secret_source
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag.nr:53:13
+       13: ResolvedTaggingStrategy::into_tag_secret_source
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/resolved_tagging_strategy.nr:45:13
+       14: TagSecretSource::new_non_interactive_handshake
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag_secret_source.nr:37:23
+       15: create_non_interactive_handshake
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/handshake.nr:151:5
+       16: PrivateContext::call_private_function
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1082:9
+       17: PrivateContext::call_private_function_with_args_hash
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/encryption/aes128.nr:356:38
+    │
+356 │             ciphertext[i] = unsafe { random() };
+    │                                      -------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::claim
+              at registry/src/main.nr:52:9
+      2: NoteMessage<Note>::deliver
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_message.nr:55:9
+      3: NoteMessage<Note>::deliver_to
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_message.nr:82:9
+      4: do_private_message_delivery
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:81:9
+      5: do_onchain_private_message_delivery
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:117:22
+      6: remove_constraints_if
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/utils/remove_constraints.nr:22:9
+      7: do_onchain_private_message_delivery
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:119:12
+      8: <impl MessageEncryption for AES128>::encrypt
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/encryption/aes128.nr:356:38
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/encryption/aes128.nr:260:25
+    │
+260 │                         random_address_point()
+    │                         ---------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+       1: NoirNameRegistry::claim
+              at registry/src/main.nr:52:9
+       2: NoteMessage<Note>::deliver
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_message.nr:55:9
+       3: NoteMessage<Note>::deliver_to
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_message.nr:82:9
+       4: do_private_message_delivery
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:81:9
+       5: do_onchain_private_message_delivery
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:117:22
+       6: remove_constraints_if
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/utils/remove_constraints.nr:22:9
+       7: do_onchain_private_message_delivery
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:119:12
+       8: <impl MessageEncryption for AES128>::encrypt
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/encryption/aes128.nr:240:13
+       9: Option<T>::unwrap_or_else
+              at std/option.nr:61:13
+      10: <impl MessageEncryption for AES128>::encrypt
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/encryption/aes128.nr:260:25
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:561:38
+    │
+561 │         let is_revertible = unsafe { is_execution_in_revertible_phase(current_counter) };
+    │                                      ------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: generate_private_external
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:105:53
+      2: PrivateContext::in_revertible_phase
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:561:38
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messaging.nr:35:9
+   │  
+35 │ ╭         get_l1_to_l2_membership_witness(
+36 │ │             message_hash,
+37 │ │             Option::some(UnsiloedNullifier { contract_address, nullifier }),
+38 │ │         )
+   │ ╰─────────' This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │  
+   = Call stack:
+     1: NoirNameRegistry::claim
+             at registry/src/main.nr:41:9
+     2: PrivateContext::consume_l1_to_l2_message
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:897:25
+     3: process_l1_to_l2_message
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messaging.nr:35:9
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+   │
+26 │     let witness = unsafe { get_public_data_witness(block_header, public_data_tree_index) };
+   │                            ------------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: NoirNameRegistry::claim
+             at registry/src/main.nr:44:13
+     2: PublicImmutable<T, &mut PrivateContext>::read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:333:9
+     3: WithHash<T, M>::historical_public_storage_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/utils/with_hash.nr:67:20
+     4: public_storage_historical_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag_derivation.nr:88:18
+   │
+88 │         unsafe { get_existing_app_siloed_handshake_secrets(STANDARD_HANDSHAKE_REGISTRY_ADDRESS, sender, recipient) };
+   │                  ------------------------------------------------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+      1: NoirNameRegistry::claim
+             at registry/src/main.nr:52:9
+      2: NoteMessage<Note>::deliver
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_message.nr:55:9
+      3: NoteMessage<Note>::deliver_to
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_message.nr:82:9
+      4: do_private_message_delivery
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:81:9
+      5: do_onchain_private_message_delivery
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/mod.nr:122:19
+      6: derive_log_tag
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag.nr:30:18
+      7: Option<T>::map_or_else
+             at std/option.nr:94:13
+      8: derive_log_tag
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag.nr:31:12
+      9: default_tag_secret_source
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag.nr:45:5
+     10: existing_handshake_secrets_or_else
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/messages/delivery/tag_derivation.nr:88:18
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: NoirNameRegistry::get_app_pseudonym
+              at registry/src/main.nr:135:25
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::get_app_pseudonym
+              at registry/src/main.nr:135:25
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+    │
+173 │     let maybe_hinted_notes = unsafe { get_notes_internal(storage_slot, options) };
+    │                                       ----------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::get_app_pseudonym
+              at registry/src/main.nr:135:25
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:158:21
+      4: PrivateSet<Note, &mut PrivateContext>::get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/private_set.nr:339:9
+      5: get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: NoirNameRegistry::use_claim_in_set_once
+              at registry/src/main.nr:111:31
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::use_claim_in_set_once
+              at registry/src/main.nr:111:31
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+    │
+173 │     let maybe_hinted_notes = unsafe { get_notes_internal(storage_slot, options) };
+    │                                       ----------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::use_claim_in_set_once
+              at registry/src/main.nr:111:31
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:158:21
+      4: PrivateSet<Note, &mut PrivateContext>::get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/private_set.nr:339:9
+      5: get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: NoirNameRegistry::use_claim_once
+              at registry/src/main.nr:90:25
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+    │
+173 │     let maybe_hinted_notes = unsafe { get_notes_internal(storage_slot, options) };
+    │                                       ----------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::use_claim_once
+              at registry/src/main.nr:90:25
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:158:21
+      4: PrivateSet<Note, &mut PrivateContext>::get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/private_set.nr:339:9
+      5: get_notes
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/note/note_getter.nr:173:39
+
+bug: Brillig function call isn't properly covered by a manual constraint
+    ┌─ registry/src/main.nr:156:13
+    │
+156 │             capsules::load(registry, slot, from).expect(f"prepare claim witness in wallet first")
+    │             ------------------------------------ This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+    │
+    = Call stack:
+      1: NoirNameRegistry::use_claim_once
+              at registry/src/main.nr:90:25
+      2: generate_private_internal_function_call
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/calls_generation/internal_functions.nr:21:19
+      3: NoirNameRegistry::_selected_claim
+              at registry/src/main.nr:156:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+    │
+328 │         let nullifier_exists = unsafe { check_nullifier_exists(nullifier) };
+    │                                         --------------------------------- There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: ExampleApp::enter
+              at example/src/main.nr:30:40
+      2: PublicImmutable<T, &mut PrivateContext>::read
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+
+bug: Input to Brillig function is in a separate subgraph to output
+     ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+     │  
+1184 │ ╭             call_private_function_internal(
+1185 │ │                 contract_address,
+1186 │ │                 function_selector,
+1187 │ │                 args_hash,
+1188 │ │                 start_side_effect_counter,
+1189 │ │                 is_static_call,
+1190 │ │             )
+     │ ╰─────────────' There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+     │  
+     = Call stack:
+       1: ExampleApp::enter
+               at example/src/main.nr:30:9
+       2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+       3: PrivateCall<M, N, T>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:42:13
+       4: PrivateContext::call_private_function_with_args_hash
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/returns_hash.nr:30:33
+   │
+30 │         let preimage = unsafe { execution_cache::load(self.hash) };
+   │                                 -------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::enter
+             at example/src/main.nr:30:9
+     2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+     3: PrivateCall<M, N, T>::call
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:46:9
+     4: ReturnsHash::get_preimage
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/returns_hash.nr:30:33
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+   │
+26 │     let witness = unsafe { get_public_data_witness(block_header, public_data_tree_index) };
+   │                            ------------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::enter
+             at example/src/main.nr:30:40
+     2: PublicImmutable<T, &mut PrivateContext>::read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:333:9
+     3: WithHash<T, M>::historical_public_storage_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/utils/with_hash.nr:67:20
+     4: public_storage_historical_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+    │
+328 │         let nullifier_exists = unsafe { check_nullifier_exists(nullifier) };
+    │                                         --------------------------------- There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: ExampleApp::enter_allowlist
+              at example/src/main.nr:40:40
+      2: PublicImmutable<T, &mut PrivateContext>::read
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+
+bug: Input to Brillig function is in a separate subgraph to output
+     ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+     │  
+1184 │ ╭             call_private_function_internal(
+1185 │ │                 contract_address,
+1186 │ │                 function_selector,
+1187 │ │                 args_hash,
+1188 │ │                 start_side_effect_counter,
+1189 │ │                 is_static_call,
+1190 │ │             )
+     │ ╰─────────────' There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+     │  
+     = Call stack:
+       1: ExampleApp::enter_allowlist
+               at example/src/main.nr:40:9
+       2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+       3: PrivateCall<M, N, T>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:42:13
+       4: PrivateContext::call_private_function_with_args_hash
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+    │
+328 │         let nullifier_exists = unsafe { check_nullifier_exists(nullifier) };
+    │                                         --------------------------------- There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: ExampleApp::enter_allowlist
+              at example/src/main.nr:42:13
+      2: PublicImmutable<T, &mut PrivateContext>::read
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/returns_hash.nr:30:33
+   │
+30 │         let preimage = unsafe { execution_cache::load(self.hash) };
+   │                                 -------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::enter_allowlist
+             at example/src/main.nr:40:9
+     2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+     3: PrivateCall<M, N, T>::call
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:46:9
+     4: ReturnsHash::get_preimage
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/returns_hash.nr:30:33
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+   │
+26 │     let witness = unsafe { get_public_data_witness(block_header, public_data_tree_index) };
+   │                            ------------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::enter_allowlist
+             at example/src/main.nr:40:40
+     2: PublicImmutable<T, &mut PrivateContext>::read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:333:9
+     3: WithHash<T, M>::historical_public_storage_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/utils/with_hash.nr:67:20
+     4: public_storage_historical_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+    │
+328 │         let nullifier_exists = unsafe { check_nullifier_exists(nullifier) };
+    │                                         --------------------------------- There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: ExampleApp::pseudonym
+              at example/src/main.nr:59:40
+      2: PublicImmutable<T, &mut PrivateContext>::read
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+     ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+     │  
+1184 │ ╭             call_private_function_internal(
+1185 │ │                 contract_address,
+1186 │ │                 function_selector,
+1187 │ │                 args_hash,
+1188 │ │                 start_side_effect_counter,
+1189 │ │                 is_static_call,
+1190 │ │             )
+     │ ╰─────────────' This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+     │  
+     = Call stack:
+       1: ExampleApp::pseudonym
+               at example/src/main.nr:59:9
+       2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+       3: PrivateCall<M, N, T>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:42:13
+       4: PrivateContext::call_private_function_with_args_hash
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+   │
+26 │     let witness = unsafe { get_public_data_witness(block_header, public_data_tree_index) };
+   │                            ------------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::pseudonym
+             at example/src/main.nr:59:40
+     2: PublicImmutable<T, &mut PrivateContext>::read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:333:9
+     3: WithHash<T, M>::historical_public_storage_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/utils/with_hash.nr:67:20
+     4: public_storage_historical_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+    │
+328 │         let nullifier_exists = unsafe { check_nullifier_exists(nullifier) };
+    │                                         --------------------------------- There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: ExampleApp::use_once
+              at example/src/main.nr:50:40
+      2: PublicImmutable<T, &mut PrivateContext>::read
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+
+bug: Input to Brillig function is in a separate subgraph to output
+     ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+     │  
+1184 │ ╭             call_private_function_internal(
+1185 │ │                 contract_address,
+1186 │ │                 function_selector,
+1187 │ │                 args_hash,
+1188 │ │                 start_side_effect_counter,
+1189 │ │                 is_static_call,
+1190 │ │             )
+     │ ╰─────────────' There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+     │  
+     = Call stack:
+       1: ExampleApp::use_once
+               at example/src/main.nr:50:9
+       2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+       3: PrivateCall<M, N, T>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:42:13
+       4: PrivateContext::call_private_function_with_args_hash
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+   │
+26 │     let witness = unsafe { get_public_data_witness(block_header, public_data_tree_index) };
+   │                            ------------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::use_once
+             at example/src/main.nr:50:40
+     2: PublicImmutable<T, &mut PrivateContext>::read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:333:9
+     3: WithHash<T, M>::historical_public_storage_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/utils/with_hash.nr:67:20
+     4: public_storage_historical_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/returns_hash.nr:30:33
+   │
+30 │         let preimage = unsafe { execution_cache::load(self.hash) };
+   │                                 -------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::use_once
+             at example/src/main.nr:50:9
+     2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+     3: PrivateCall<M, N, T>::call
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:46:9
+     4: ReturnsHash::get_preimage
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/returns_hash.nr:30:33
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+    │
+328 │         let nullifier_exists = unsafe { check_nullifier_exists(nullifier) };
+    │                                         --------------------------------- There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: ExampleApp::vote
+              at example/src/main.nr:72:13
+      2: PublicImmutable<T, &mut PrivateContext>::read
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+
+bug: Input to Brillig function is in a separate subgraph to output
+    ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+    │
+328 │         let nullifier_exists = unsafe { check_nullifier_exists(nullifier) };
+    │                                         --------------------------------- There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+    │
+    = Call stack:
+      1: ExampleApp::vote
+              at example/src/main.nr:70:40
+      2: PublicImmutable<T, &mut PrivateContext>::read
+              at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:328:41
+
+bug: Input to Brillig function is in a separate subgraph to output
+     ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+     │  
+1184 │ ╭             call_private_function_internal(
+1185 │ │                 contract_address,
+1186 │ │                 function_selector,
+1187 │ │                 args_hash,
+1188 │ │                 start_side_effect_counter,
+1189 │ │                 is_static_call,
+1190 │ │             )
+     │ ╰─────────────' There is no path from the output of this Brillig call to either return values or inputs of the circuit, which creates an independent subgraph. This is quite likely a soundness vulnerability
+     │  
+     = Call stack:
+       1: ExampleApp::vote
+               at example/src/main.nr:70:9
+       2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+       3: PrivateCall<M, N, T>::call
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:42:13
+       4: PrivateContext::call_private_function_with_args_hash
+               at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/private_context.nr:1184:13
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+   │
+18 │     let instance = unsafe { get_contract_instance_internal(address) };
+   │                             --------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:114:20
+     3: get_contract_instance
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/oracle/get_contract_instance.nr:18:29
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/returns_hash.nr:30:33
+   │
+30 │         let preimage = unsafe { execution_cache::load(self.hash) };
+   │                                 -------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::vote
+             at example/src/main.nr:70:9
+     2: ContractSelfPrivate<Storage, CallSelf, EnqueueSelf, CallSelfStatic, EnqueueSelfStatic, CallInternal, CallSelfUtility>::call
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/contract_self/contract_self_private.nr:258:9
+     3: PrivateCall<M, N, T>::call
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/calls.nr:46:9
+     4: ReturnsHash::get_preimage
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/context/returns_hash.nr:30:33
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+   │
+26 │     let witness = unsafe { get_public_data_witness(block_header, public_data_tree_index) };
+   │                            ------------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: ExampleApp::vote
+             at example/src/main.nr:70:40
+     2: PublicImmutable<T, &mut PrivateContext>::read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/state_vars/public_immutable.nr:333:9
+     3: WithHash<T, M>::historical_public_storage_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/utils/with_hash.nr:67:20
+     4: public_storage_historical_read
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/history/storage.nr:26:28
+
+bug: Brillig function call isn't properly covered by a manual constraint
+   ┌─ /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+   │
+18 │     let should_use_pending_read_request = unsafe { is_nullifier_pending(unsiloed_nullifier, contract_address) };
+   │                                                    ---------------------------------------------------------- This Brillig call's inputs and its return values haven't been sufficiently constrained. This should be done to prevent potential soundness vulnerabilities
+   │
+   = Call stack:
+     1: generate_private_external
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/internals_functions_generation/external/private.nr:96:17
+     2: assert_is_initialized_private
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/macros/functions/initialization_utils.nr:116:39
+     3: compute_nullifier_existence_request
+             at /root/nargo/github.com/AztecProtocol/aztec-nr/v5.2.1/aztec/src/nullifier/utils.nr:18:52
+
