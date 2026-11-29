@@ -48,11 +48,16 @@ function dialog(title,build){return new Promise(resolve=>{const d=el('dialog');d
 async function choose(options){const picked=await dialog('Choose a wallet or account',(d,close)=>{for(const option of options)d.append(rawButton(option.name,()=>close(option)));d.append(rawButton('Cancel',()=>close(null)))});if(!picked)throw new Error('Connection cancelled.');return picked}
 async function verify(hash){const {hashToEmoji}=await import('@aztec/wallet-sdk/crypto');return dialog('Compare these symbols with your wallet',(d,close)=>{d.append(el('p',hashToEmoji(hash)),rawButton('They match',()=>close(true),'primary'),rawButton('Cancel',()=>close(false)))})}
 async function ensureEthereum(){
-  if(!evm){evm=await connectEthereum(config,ctx,{injected:true});renderBackup()}
+  if(!evm){evm=await connectEthereum(config,ctx,{injected:!config.local});renderBackup()}
   return evm;
 }
 async function connect(){
-  aztec=await connectAztec(config,ctx,rawRegistry,rawApp,{choose,verify,onDisconnect:()=>{aztec=null;selected=null;if(widget)next(0);else{status('Aztec wallet disconnected. Reconnect to continue.');render()}}});render();
+  if(!aztec)aztec=await connectAztec(config,ctx,rawRegistry,rawApp,{choose,verify,onDisconnect:()=>{aztec=null;selected=null;if(widget)next(0);else{status('Aztec wallet disconnected. Reconnect to continue.');render()}}});render();
+}
+async function confirmTestWallet(action){
+  if(!config.local)return;
+  const approved=await dialog('Test Wallet',(d,close)=>{d.append(el('p',`${action} on local test networks using test funds.`),rawButton('Confirm',()=>close(true),'primary'),rawButton('Cancel',()=>close(false)))});
+  if(!approved)throw new Error('Test Wallet request cancelled.');
 }
 function upsert(r){record=vault.upsert(r);renderBackup();return record}
 async function persist(){await vault.persist()}
@@ -60,6 +65,7 @@ function fingerprint(){return record?`${record.secretHash}:${record.state}:${rec
 function downloadLink(box){const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(box,null,2)],{type:'application/json'}));a.download='noirname-recovery.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 async function download(){
   if(!record)return;backupTarget='download';backupMessage='Preparing encrypted recovery…';renderBackup();
+  await confirmTestWallet('Sign recovery backup');
   const stamp=fingerprint(),at=titles[frontier],snapshot=structuredClone(vault.records),box=await vault.backup(snapshot);downloadLink(box);
   backupStamp={stamp,at};backupMessage='';renderBackup();
 }
@@ -72,6 +78,7 @@ async function importFile(file){
   inspectRecovery(box);
   backupMessage='File selected · connect Ethereum';renderBackup();await ensureEthereum();
   backupMessage='Ethereum connected · unlock with a signature';renderBackup();
+  await confirmTestWallet('Sign to unlock recovery');
   const preview=await vault.preview(box);
   backupMessage='Decrypted · checking progress';renderBackup();
   let target=preview.imported[0];
@@ -104,7 +111,7 @@ function renderBackup(){
 }
 function stepInfo(index){
   const copies=widget?[
-    'Approve wallet access, choose an account and compare the connection symbols. No transaction is sent while reading your verified names.',
+    config.local?'Connect Test Wallet to read your verified names. No transaction is sent.':'Approve wallet access, choose an account and compare the connection symbols. No transaction is sent while reading your verified names.',
     '',
     'One Aztec transaction. ExampleApp checks a valid claim, not a site-specific login. Your name, Ethereum address and secret stay private. Network metadata and fees remain visible.',
     ''
@@ -139,6 +146,7 @@ async function send(){
   await ensureEthereum();
   upsert(await findBridgeRecord(ctx.publicClient,config,abi,record,{onStatus:status}));
   if(!record.l1Tx){
+    await confirmTestWallet('Send Ethereum transaction');
     const {request}=await ctx.publicClient.simulateContract({address:config.portal,abi,functionName:'bridge',args:[record.namehash,record.secretHash],account:evm.account});
     const hash=await evm.writeContract(request);upsert({...record,l1Tx:hash});status(`Submitted: ${hash}`);time.textContent='Ethereum submitted';await persist();
   }
@@ -154,6 +162,7 @@ async function claim(){
     upsert({...record,state:'claimed',owner:aztec.owner.toString(),claimKey:key});await persist();next(4);return;
   }
   await startMonitor();if(!messageReady)throw new Error('The message is still travelling to Aztec. Retry later; no claim transaction was sent.');
+  await confirmTestWallet('Send Aztec claim transaction');
   upsert(await claimName({registry:aztec.registry,owner:aztec.owner,record}));await persist();next(4);
 }
 function review(c){
@@ -169,38 +178,44 @@ function render(){
     else{panel.setAttribute('aria-label',titles[i]);const inside=el('div',null,'inside');const description=el('p',descriptions[i],'description');description.hidden=!descriptions[i];inside.append(description);const info=stepInfo(i);if(info)inside.append(info);inside.append(el('div',null,'controls'),el('p',messages.get(i)?.message??'','status'));inside.lastChild.classList.toggle('error',messages.get(i)?.error??false);inside.lastChild.setAttribute('role','status');inside.lastChild.setAttribute('aria-live','polite');panel.append(inside)}blocks.append(panel);
   });
   const c=controls();links.replaceChildren();
-  if(aztec)links.append(button('Disconnect Aztec',async()=>{await aztec.disconnect();aztec=null;selected=null;if(widget)next(0);else render()},true));
+  if(aztec)links.append(button(config.local?'Disconnect Test Wallet':'Disconnect Aztec',async()=>{await aztec.disconnect();aztec=null;if(config.local)evm=null;selected=null;if(widget)next(0);else render()},true));
   if(step<frontier){review(c);renderBackup();setBusy();return}
   if(widget)renderWidget(c);else renderApp(c);
   renderBackup();setBusy();
 }
 function renderWidget(c){
-  if(step===0)c.append(button('Connect Aztec',async()=>{await connect();await refreshNames()}));
+  if(step===0)c.append(button(config.local?'Connect Wallet':'Connect Aztec',async()=>{await connect();await refreshNames()}));
   if(step===1){
     if(!names.length){blocks.querySelector('.description').textContent='No verified names yet.';const link=el('a','Verify a name','primary add-name');link.href=registrationUrl(config,location.origin,location.href);c.append(link);return;}
-    const list=el('div',null,'names');for(const r of names){const label=el('label',null,'choice'),radio=el('input');radio.type='radio';radio.name='claim';radio.checked=selected?.claimKey===r.claimKey;radio.onchange=()=>{selected=r};label.append(radio,el('span',r.name));list.append(label)}c.append(list,button('Continue',()=>next(2)));
+    const list=el('div',null,'names');for(const r of names){const label=el('label',null,'choice'),radio=el('input');radio.type='radio';radio.name='claim';radio.checked=selected?.claimKey===r.claimKey;radio.onchange=()=>{selected=r};label.append(radio,el('span',r.name));list.append(label)}
+    const add=el('a','Verify a new name','quiet add-name');add.href=registrationUrl(config,location.origin,location.href);
+    c.append(list,button('Continue',()=>next(2)),add);
   }
   if(step===2){
     blocks.querySelector('.description').textContent=`Confirm your proof for ${requester.label}.`;
     c.append(el('p',selected.name,'address'));
     c.append(button('Confirm',async()=>{
+      await confirmTestWallet('Send ExampleApp transaction');
       const receipt=await appTransaction({...aztec,key:selected.claimKey});widgetReceipt=receipt.txHash.toString();next(3);
     }));
   }
   if(step===3){blocks.querySelector('.description').textContent=`${selected.name} verified.`;status(widgetReceipt);time.textContent='';c.append(button('Choose another name',refreshNames));}
 }
 function renderApp(c){
-  if(step===0)c.append(button('Use wallet extension',async()=>{await ensureEthereum();next(1)}));
-  if(step===1){const input=field('yourname.eth');c.append(input,button('Check',async()=>{
+  if(step===0)c.append(button(config.local?'Connect Wallet':'Use wallet extension',async()=>{await ensureEthereum();if(config.local)await connect();next(1)}));
+  if(step===1){const input=field('yourname.eth');if(config.local){input.value='alice.eth';c.append(el('p','Test Wallet connected · local test networks','address'))}c.append(input,button('Check',async()=>{
     await ensureEthereum();const {name,namehash}=normalizedName(input.value);status('Checking ENS ownership…');const owner=await ctx.publicClient.readContract({address:config.portal,abi,functionName:'ownerOf',args:[namehash]});if(owner.toLowerCase()!==evm.account.address.toLowerCase())throw new Error('This wallet does not own this ENS registry record.');
+    if(aztec&&(await listVerifiedNames(aztec.registry,aztec.owner)).some(item=>item.name===name)){
+      record={name};messageReady=false;monitor=null;next(4);return;
+    }
     const fresh=await newRecovery(config,name);fresh.searchFromBlock=(await ctx.publicClient.getBlockNumber()).toString();fresh.ethereumOwner=evm.account.address.toLowerCase();upsert(fresh);messageReady=false;monitor=null;next(2);
   }));}
   if(step===2){c.append(button(record?.l1Tx?'Wait for transaction':'Send',send));status(record?.l1Tx?`Submitted: ${record.l1Tx}`:record?.name??'');}
-  if(step===3){c.append(button(aztec?'Claim':'Connect & claim',claim));if(aztec)c.append(el('p',aztec.owner.toString(),'address'));status(messages.get(3)?.message??`${record.messageHash?'Ethereum mined':'Ethereum submitted'}: ${record.l1Tx}`);}
+  if(step===3){c.append(button(aztec?'Claim':'Connect & claim',claim));if(aztec)c.append(el('p',config.local?'Test Wallet · '+aztec.owner.toString():aztec.owner.toString(),'address'));status(messages.get(3)?.message??`${record.messageHash?'Ethereum mined':'Ethereum submitted'}: ${record.l1Tx}`);}
   if(step===4){time.textContent='';const link=el('a','Return to site','primary');link.href=returnTo;c.append(link,button('Verify another name',()=>{record=null;selected=null;messageReady=false;monitor=null;messages.clear();next(evm?1:0)},true));status(record?.l2Tx?`Transaction: ${record.l2Tx}`:'Existing private claim found in your wallet.');}
 }
 try{
-  const fetchJSON=async url=>{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw new Error('Deployment is not configured. Run npm start locally, or deploy contracts and rebuild the public site.');return r.json()};
+  const fetchJSON=async url=>{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw new Error('Deployment is not configured. Start local networks and run npm run local:setup.');return r.json()};
   [config,rawRegistry,rawApp,{abi}]=await Promise.all(['/config.json','/artifacts/registry.json','/artifacts/app.json','/artifacts/portal.json'].map(fetchJSON));
   const origin=noirnameOrigin(config,location.origin);if(!config.local&&origin!==location.origin)throw new Error('Open NoirName on its configured domain: '+origin);
   requester=requestingSite(config,location.origin,location.search);returnTo=safeReturnUrl(new URLSearchParams(location.search).get('return'),config,location.origin);ctx=clients(config);

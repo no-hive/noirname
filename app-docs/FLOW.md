@@ -5,12 +5,12 @@ The flow includes the agreed changes and proposed UI features. English UI, IBM P
 | Screen | Available actions | Result / recovery |
 |---|---|---|
 | Widget Connect | Connect Aztec | Direct discovery, symbol comparison, permissions, account choice. Errors stay here. No Ethereum or Backup. |
-| Widget Choose | Select a private wallet name; Continue | First valid name selected automatically. Labels are read from private notes and checked against claim namehash. |
+| Widget Choose | Select a private wallet name; Continue; Verify a new name | First valid name selected automatically. Labels are read from private notes and checked against claim namehash. The new-name link opens the longer App flow. |
 | Widget empty | Verify a name | Bright action to the configured NoirName `/app`, with safe return parameter. No Add action on other screens. |
 | Widget Confirm | Confirm transaction | Shows requester, selected private name, fixed ExampleApp destination and exact privacy scope; inline explanation; the action requests the wallet directly. Errors stay; no false success. |
 | Widget Done | Choose another name | Mined transaction hash; choosing again rereads wallet notes. |
 | App 1 | Use wallet extension | One button, no extra text in the connection card. Requests the extension directly, including local mode. Upload is available below. |
-| App 2 | Enter ENS name; Check | Normalization and portal ownerOf check; invalid/not-owned stays. Success creates a random secret and enables Download. |
+| App 2 | Enter ENS name; Check | Normalization and portal ownerOf check; invalid/not-owned stays. When the Aztec wallet is connected and already has this verified name, the App skips creating another claim. Otherwise success creates a random secret and enables Download. |
 | App 3 | Send / Wait for transaction | Inline public/private data and backup warning, one direct L1 send. Known hash is reused. Receipt/event checks then live Aztec waiting. No manual hash input. |
 | App 4 | Connect Aztec & claim / Claim | Connect, check for existing claim, wait for message readiness and request claim directly. Explanation stays in the step. Existing wallet claim skips duplicate submission. Pending/timeouts can retry. |
 | App 5 | Return to site; Verify another name | Real navigation back to initiating widget, or own Try by default. Another name starts at 2 with Ethereum connected, otherwise 1. |

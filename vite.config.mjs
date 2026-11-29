@@ -15,7 +15,9 @@ export default defineConfig(({command,mode})=>{
  return {
   plugins:[{name:'noirname-embed-headers',configureServer:server=>embedHeaders(server,walletTest?makeWalletTestConfig(process.env):null),configurePreviewServer:server=>embedHeaders(server,null)},nodePolyfills({include:['buffer','process','path','util','events','stream'],globals:{Buffer:true,global:true,process:true}})],
   define:{'process.env.NODE_ENV':JSON.stringify(process.env.NODE_ENV??'development'),'__NOIRNAME_WALLET_TEST_MODE__':JSON.stringify(walletTest)},
-  optimizeDeps:{exclude:['@aztec/bb.js','@aztec/noir-acvm_js','@aztec/noir-noirc_abi']},
+  // Keep the SQLite worker URL relative to its package, not Vite's dep cache.
+  resolve:{alias:{'#msgpackr':'msgpackr/index-no-eval'}},
+  optimizeDeps:{include:['pino','msgpackr/index-no-eval','sha3','lodash.chunk','hash.js','json-stringify-deterministic','util','buffer'],exclude:['@aztec/bb.js','@aztec/noir-acvm_js','@aztec/noir-noirc_abi','@aztec/kv-store/sqlite-opfs']},
   // Prover assets are large; skip the informational gzip-size pass. Runtime
   // compression belongs to the static host and is unaffected by this option.
   build:{target:'esnext',reportCompressedSize:false,rollupOptions:{input:{main:'index.html',try:'try/index.html',app:'app/index.html',widget:'widget/index.html'}}},

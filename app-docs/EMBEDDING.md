@@ -28,7 +28,7 @@ The launcher derives the NoirName origin from its own script URL, appends the ho
 2. Names and claim keys are read from private wallet notes. The first name is selected automatically. The browser normalizes and recomputes every label's ENS namehash against the authenticated ClaimNote before displaying it; malformed metadata is ignored. Continue opens confirmation.
 3. Confirmation identifies the requesting site and fixed deployed ExampleApp, selected private name, actual disclosure, fees and transaction metadata. Explanations are in the step; Confirm requests the wallet directly. Success requires a mined receipt; rejection/error stays on Confirm.
 4. Done shows the transaction hash. Choose another name rereads wallet notes.
-5. Only an empty name list offers **Verify a name**. That bright action always navigates to **NoirName's own `/app`**, carrying a validated return URL. There is no Add action elsewhere in the widget.
+5. An empty name list offers **Verify a name**; a populated list offers **Verify a new name**. Both navigate to **NoirName's own `/app`**, carrying a validated return URL.
 6. App runs Ethereum → Name/Check → Send → Aztec/Claim → Verified. Optional Download and Upload cards stay below the process. Return to site navigates back to the initiating NoirName widget route; connect again as needed, and names are reread from the wallet. A bfcache return with an existing wallet connection also rereads notes.
 
 ## Contract and origin boundary

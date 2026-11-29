@@ -66,3 +66,5 @@ tmp/
 # Generated local runtime files
 artifacts/l1/
 public/config.json
+public/artifacts/
+LOCAL_MVP_PLAN.md

@@ -13,6 +13,7 @@ try {os.networkInterfaces()} catch {
   syncBuiltinESMExports();
 }
 export const root = path.resolve(import.meta.dirname, '..');
+process.env.LOG_LEVEL ??= 'warn';
 fs.mkdirSync(path.join(root,'.runtime/tmp'), {recursive:true});
 process.env.TMPDIR ??= path.join(root,'.runtime/tmp');
 process.env.RAYON_NUM_THREADS ??= '2';

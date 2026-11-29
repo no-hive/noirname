@@ -8,7 +8,7 @@ import {Window} from 'happy-dom';
 import {privateKeyToAccount} from 'viem/accounts';
 import {RecoveryStore} from '../src/recovery-store.mjs';
 const account=privateKeyToAccount('0x'+'1'.padStart(64,'0'));
-const config={local:true,chainId:31337,portal:'0x'+'a'.repeat(40),registry:'registry',app:'app',rollupVersion:1};
+const config={local:false,chainId:31337,portal:'0x'+'a'.repeat(40),registry:'registry',app:'app',rollupVersion:1};
 const deployment='deployment',key='0x'+'7'.padStart(64,'0'),tx='0x'+'1'.repeat(64),l2='0x'+'2'.repeat(64);
 let passed=0;const ok=m=>console.log(`PASS UI ${++passed}: ${m}`);
 // Keep Node alive while VM/WebCrypto work drains; fail visibly if the suite stalls.
@@ -28,7 +28,7 @@ async function app(path,chain={names:[]}){
  listClaimKeys:async()=>chain.names.map(n=>n.claimKey),listVerifiedNames:async()=>chain.names,
  claimName:async({record})=>{calls.claim++;if(chain.rejectClaim)throw new Error('Claim rejected');chain.names.push({name:record.name,claimKey:key});return {...record,state:'claimed',l2Tx:l2,claimKey:key}},
  appTransaction:async()=>{calls.confirm++;if(chain.rejectConfirm)throw new Error('Transaction rejected');return {txHash:l2}},Fr:{fromString:()=>({})}};
- const wallets={clients:()=>({node,publicClient}),connectEthereum:async(_config,_ctx,options)=>{assert.equal(options.injected,true);calls.ethereum++;if(chain.rejectEthereum)throw new Error('Wallet request rejected');return wallet},connectAztec:async()=>{calls.aztec++;return connected}};
+ const wallets={clients:()=>({node,publicClient}),connectEthereum:async(_config,_ctx,options)=>{assert.equal(options.injected,!config.local);calls.ethereum++;if(chain.rejectEthereum)throw new Error('Wallet request rejected');return wallet},connectAztec:async()=>{calls.aztec++;return connected}};
  const navigation=await import('../src/navigation.mjs');
  const exportsByModule={'./style.css':{},'./wallets.mjs':wallets,'./protocol.mjs':protocol,'./claims.mjs':{deriveClaimKey:async()=>({toString:()=>key})},'./recovery-store.mjs':{RecoveryStore},'./vault.mjs':await import('../src/vault.mjs'),'./navigation.mjs':navigation};
  const U=class extends URL{};U.createObjectURL=blob=>{downloaded=blob;return 'blob:recovery'};U.revokeObjectURL=()=>{};
@@ -59,7 +59,7 @@ assert.match(ui.doc.querySelector('.step-info').textContent,/0 ETH/);await ui.cl
 chain.rejectClaim=true;await ui.click('Connect & claim');await until(()=>ui.doc.querySelector('.status').textContent==='Claim rejected');assert.equal(ui.doc.querySelector('.active').getAttribute('aria-label'),'Connect Aztec & claim');
 chain.rejectClaim=false;await ui.click('Claim');await ui.at('Verified');assert.equal(ui.calls.send,1);assert.equal(ui.find('Return to site','a').getAttribute('href'),'http://localhost:5173/try/?resume=1');ok('A rejected claim stays on Claim; retry reaches Verified without another L1 send');
 await ui.click('Verify another name');await ui.at('Name + Check');assert.equal(ui.calls.ethereum,1);await ui.close();
-const widget=await app('/try/',chain);await widget.click('Connect Aztec');await widget.at('Choose a name');assert.equal(widget.doc.querySelector('input[type=radio]').checked,true);assert.equal(widget.calls.ethereum,0);assert.equal(widget.doc.querySelector('.backup'),null);assert(!widget.find('Verify a name','a'));await widget.click('Continue');await widget.at('Confirm');
+const widget=await app('/try/',chain);await widget.click('Connect Aztec');await widget.at('Choose a name');assert.equal(widget.doc.querySelector('input[type=radio]').checked,true);assert.equal(widget.calls.ethereum,0);assert.equal(widget.doc.querySelector('.backup'),null);assert.equal(new URL(widget.find('Verify a new name','a').href).pathname,'/app/');await widget.click('Continue');await widget.at('Confirm');
 assert.match(widget.doc.querySelector('.step-info').textContent,/site-specific/);chain.rejectConfirm=true;await widget.click('Confirm');await until(()=>widget.doc.querySelector('.status').textContent==='Transaction rejected');assert.equal(widget.doc.querySelector('.active').getAttribute('aria-label'),'Confirm');chain.rejectConfirm=false;await widget.click('Confirm');await widget.at('Done');assert.match(widget.doc.querySelector('.status').textContent,/0x222/);await widget.click('Choose another name');await widget.at('Choose a name');assert.equal(widget.calls.ethereum,0);ok('Fresh widget reads wallet names, handles rejected confirmation and rereads after Done');await widget.close();
 // Import a prepared file into a separate App runtime, then cancel switching to another name.
 const restored=await app('/app/');
@@ -73,4 +73,8 @@ restored.chain.names.push({name:'alice.eth',claimKey:key});
 await drop(await claimedStore.backup());await restored.at('Connect Aztec & claim');await restored.click('Connect & claim');await restored.at('Verified');assert.equal(restored.calls.claim,0);ok('Imported claimed flags are rechecked in Aztec and an existing wallet claim skips a new transaction');
 claimedStore.upsert(restored.makeRecord('bob.eth'));
 await drop(await claimedStore.backup());await until(()=>restored.doc.querySelector('dialog h2'));await until(()=>restored.doc.querySelector('dialog h2')?.textContent==='Choose a name to resume');await restored.click('bob.eth · Send','dialog button');await until(()=>restored.doc.querySelector('dialog h2')?.textContent==='Switch process?');await restored.click('Switch process','dialog button');await restored.at('Send');assert.match(restored.doc.querySelector('.status').textContent,/bob.eth/);ok('Multi-name Upload chooses a name and only switches the active process after confirmation');await restored.close();
+config.local=true;
+const local=await app('/app/');await local.click('Connect Wallet');await local.at('Name + Check');assert.equal(local.calls.ethereum,1);assert.equal(local.calls.aztec,1);assert.equal(local.doc.querySelector('.field').value,'alice.eth');assert.match(local.doc.body.textContent,/Test Wallet connected/);
+await local.click('Check');await local.at('Send');await local.click('Send');await until(()=>local.doc.querySelector('dialog h2')?.textContent==='Test Wallet');await local.click('Cancel','dialog button');await until(()=>local.doc.querySelector('.status').textContent==='Test Wallet request cancelled.');assert.equal(local.calls.send,0);await local.click('Send');await local.click('Confirm','dialog button');await local.at('Connect Aztec & claim');assert.equal(local.calls.send,1);await local.close();ok('Test Wallet connects both accounts and requires confirmation before sending');
+const existing=await app('/app/',{names:[{name:'alice.eth',claimKey:key}]});await existing.click('Connect Wallet');await existing.at('Name + Check');await existing.click('Check');await existing.at('Verified');assert.equal(existing.calls.send,0);assert.equal(existing.calls.claim,0);assert.match(existing.doc.querySelector('.status').textContent,/Existing private claim/);await existing.close();ok('An existing verified wallet name skips creating another claim');
 clearTimeout(deadline);console.log(`${passed} DOM flow scenarios passed (mock wallet/network boundaries).`);

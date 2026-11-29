@@ -5,6 +5,11 @@ import {Fr,AztecAddress,attachContracts,checkNetwork} from './protocol.mjs';
 export function localOnly(config) {
   if(!config.local||config.chainId!==31337||!['localhost','127.0.0.1','[::1]'].includes(location.hostname))
     throw new Error('Local test accounts are restricted to localhost / chain 31337.');
+  for(const [endpoint,path] of [[config.l1RpcUrl,'/ethereum'],[config.aztecRpcUrl,'/aztec']]) {
+    const url=new URL(endpoint,location.origin);
+    if(url.origin!==location.origin||url.pathname!==path||url.search||url.hash)
+      throw new Error('Test Wallet requires the local RPC proxy.');
+  }
 }
 export function clients(config) {
   const absolute=p=>new URL(p,location.origin).href;

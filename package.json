@@ -10,7 +10,7 @@
     "start": "node scripts/start.mjs",
     "build": "node scripts/build-l1.mjs && vite build",
     "test": "node scripts/test.mjs",
-    "test:unit": "node --test tests/*.test.mjs",
+    "test:unit": "node scripts/build-l1.mjs && node --test tests/*.test.mjs",
     "test:e2e": "node scripts/start.mjs --test",
     "build:aztec": "node scripts/build-aztec.mjs",
     "check:network": "node --env-file-if-exists=.env scripts/check-network.mjs",
@@ -19,7 +19,10 @@
     "build:public": "node --env-file-if-exists=.env scripts/build-public.mjs",
     "start:wallet-test": "node --env-file-if-exists=.env.wallet-test scripts/start-wallet-test.mjs",
     "test:wallet-test": "node tests/wallet-test-smoke.mjs",
-    "test:flow": "node --max-old-space-size=384 --experimental-vm-modules tests/ui-flow.mjs"
+    "test:flow": "node --max-old-space-size=384 --experimental-vm-modules tests/ui-flow.mjs",
+    "local:networks": "node scripts/local-networks.mjs",
+    "local:setup": "node scripts/local-setup.mjs",
+    "local:app": "node scripts/local-app.mjs"
   },
   "dependencies": {
     "@aztec/accounts": "5.2.0",
