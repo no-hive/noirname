@@ -1,3 +1,5 @@
+> Historical reference: the maintained technical documentation is in `5-mintlify-docs/`. This document may describe an earlier version or deployment.
+
 # Implemented flow — v0.7.2
 
 The flow includes the agreed changes and proposed UI features. English UI, IBM Plex Serif Medium, colored collapsed strips, equal-height panels, horizontal desktop layout and vertical mobile layout remain.

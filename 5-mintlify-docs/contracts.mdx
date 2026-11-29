@@ -1,0 +1,33 @@
+---
+title: "Contract reference"
+description: "Portal, registry, private notes and ExampleApp"
+---
+
+## Ethereum NamePortal
+
+`1-ethereum-contracts/src/NamePortal.sol` is compiled with Solidity 0.8.30. Its constructor accepts explicit ENS Registry and NameWrapper addresses and requires both to contain code. The deployer initializes the portal once with the Aztec governance registry and private registry address; initialization checks the canonical rollup and Inbox. The portal is coupled to the configured rollup version.
+
+| Entry point | Meaning |
+| --- | --- |
+| `ownerOf(bytes32)` | ENS Registry owner, or the NameWrapper token owner when the record is wrapped. |
+| `contentHash(bytes32)` | Deterministic content for the Aztec message. |
+| `bridge(bytes32, bytes32)` | Recheck ownership and send a message using the namehash and secret hash; return message hash and index. |
+| `enter_noirname(bytes32, bytes32)` | Compatibility entry point with the same bridge effect; returns `true`. |
+
+`Initialized` records dependencies and `NameBridged` records the owner, namehash, message hash, index and secret hash. Zero and out-of-field secret hashes are rejected. The secret itself is never sent to Ethereum.
+
+## Aztec NoirNameRegistry
+
+`2-aztec-net-contracts/registry` is pinned to Aztec 5.2.0. `claim` consumes the L1-to-L2 message and creates an owner-scoped ClaimNote. It also stores up to 255 UTF-8 bytes of display metadata in up to three encrypted NameNote chunks. The circuit does not recompute ENS normalization or namehash from this metadata; the widget validates it against the ClaimNote before display.
+
+Constrained methods are the authorization boundary:
+
+- `assert_has_claim` and `assert_in_set` check claim possession or allowlist membership.
+- `use_claim_once` and `use_claim_in_set_once` additionally consume a scoped one-use nullifier.
+- `get_app_pseudonym` returns an application-specific pseudonym for the selected claim.
+
+`list_claim_keys`, `list_claims`, `list_name_chunks` and `prepare_witness` are unconstrained wallet utilities, not proofs to trust in an application contract. See [integration](/integration) for authorization and witness preparation.
+
+## ExampleApp
+
+`2-aztec-net-contracts/example` pins its registry and allowlist root. `enter` calls `assert_has_claim` in a private transaction, but has no subsequent business effect. Other methods demonstrate allowlist checks, one-use claims and pseudonyms. `vote` checks membership and one-use, then enqueues a public vote tally; the election ID and candidate become public. It is a demo, not a complete election system.

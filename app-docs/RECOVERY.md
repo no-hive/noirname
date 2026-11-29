@@ -1,3 +1,5 @@
+> Historical reference: the maintained technical documentation is in `5-mintlify-docs/`. This document may describe an earlier version or deployment.
+
 # Recovery — v0.7.2
 
 Recovery lives only in the **Download** and **Upload** cards below the process of `/app`, outside the five main steps. The widget has no recovery controls or Ethereum connection. Download becomes available after a successful name/ownership check; Upload is available from the first screen, including drag and drop of one JSON file up to 1 MB.

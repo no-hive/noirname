@@ -1,17 +1,18 @@
 ---
-title: "Guides"
-description: "Start contributing to NoirName."
+title: "Contributing"
+description: "Repository layout and contribution workflow"
 ---
 
-# Guides
+The root README covers local startup. The primary code lives in:
 
-## Contribute to NoirName
+| Path | Purpose |
+| --- | --- |
+| `1-ethereum-contracts/` | NamePortal and local ENS fixtures. |
+| `2-aztec-net-contracts/` | Registry, notes, ExampleApp and Noir tests. |
+| `src/`, `app/`, `try/`, `widget/` | Shared browser logic and UI entry points. |
+| `scripts/` | Local networks, deployment, builds and test runners. |
+| `5-mintlify-docs/` | Maintained documentation site. |
+| `app-docs/` | Earlier technical documents and historical verification artifacts. |
+| `4-widget/`, `integrations/walletconnect/` | Earlier prototypes, not the current local MVP path. |
 
-NoirName welcomes contributions to its Ethereum contract, Aztec contract, frontend, and documentation.
-
-1. Browse [open issues](https://github.com/no-hive/noirname/issues) and choose one to work on.
-2. If you have a new idea, open an issue first and describe the proposed change.
-3. Fork the [repository](https://github.com/no-hive/noirname), make a focused change, and follow any setup or test instructions in the repository.
-4. Open a pull request that explains the change and how you checked it. Link the related issue when there is one.
-
-Check the repository's `LICENSE` and contribution instructions before submitting. The supplied project material describes an MIT license, but the repository's current files are authoritative.
+For a change, inspect the relevant contract and tests, keep SDK, Noir sources and processed artifacts compatible, run the relevant checks from [Testing](/testing), and describe behavior and validation in the pull request. Contract changes require redeployment; UI reload does not update deployed bytecode. See the repository `LICENSE` and dependency licenses for licensing information; IBM Plex Serif Medium is distributed under SIL OFL 1.1 (`public/fonts/OFL.txt`).

@@ -1,3 +1,5 @@
+> Historical reference: the maintained technical documentation is in `5-mintlify-docs/`. This document may describe an earlier version or deployment.
+
 # Verification — direct wallet actions v0.7.2
 
 Current update: 37 unit tests and 11 DOM scenarios passed, including single-button extension connection (also for local mode), extension rejection, inline transaction context, direct signature/send/claim/confirm actions without preliminary warning dialogs, separate Download/Upload modules, recovery field drops, restore/switch cancellation and existing-claim reuse. Solidity/Vite production build, JavaScript syntax and the Aztec source/artifact manifest passed. Current results: `direct-v0.7.2/`.

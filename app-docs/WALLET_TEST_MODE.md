@@ -1,3 +1,5 @@
+> Historical reference: the maintained technical documentation is in `5-mintlify-docs/`. This document may describe an earlier version or deployment.
+
 # Real-wallet test mode — v0.5.0
 
 ## Start

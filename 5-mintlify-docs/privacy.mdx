@@ -1,0 +1,12 @@
+---
+title: "Privacy and limitations"
+description: "What claims prove and what remains observable"
+---
+
+The Ethereum transaction exposes its sender, the namehash, secret hash and bridge metadata. A namehash is not encryption: observers can test guesses. Timing, network metadata and small anonymity sets may correlate activity across networks. Private name notes are encrypted and readable by the wallet and trusted NoirName UI; a malicious frontend can steal secrets regardless of contract privacy.
+
+A claim attests control at the time of the Ethereum transaction. ENS transfers, expiration and revocation do not invalidate it. For an unwrapped name the portal checks the ENS Registry record owner/controller, which is not a separate registrar ownership proof. GWEI names are not implemented.
+
+A name can produce multiple claims. One-use nullifiers are per claim, application and action scope, not per human or ENS name. Application pseudonyms are per selected claim and application. A one-member allowlist or public application effects can identify or correlate users by inference.
+
+The local network uses simulated proofs and publicly known test keys. It is for development only. Public deployment, real production proving, external wallet acceptance and a cryptographic audit are not established by the local tests.

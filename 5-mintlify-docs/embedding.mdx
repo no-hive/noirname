@@ -1,0 +1,28 @@
+---
+title: "Widget and embedding"
+description: "Open the NoirName widget from another site"
+---
+
+The same deployment serves `/try/` (inline widget), `/widget/` (standalone widget), `/app/` (claim creation) and `/embed.js` (launcher). A site can include the launcher from the canonical NoirName origin:
+
+```html
+<script src="https://YOUR-NOIRNAME-DOMAIN/embed.js"
+        data-noirname data-label="Use my name"></script>
+```
+
+Or mount it explicitly:
+
+```html
+<div id="noirname-button"></div>
+<script src="https://YOUR-NOIRNAME-DOMAIN/embed.js"></script>
+<script>
+  const launcher = NoirName.mount('#noirname-button', {label: 'Use my name'});
+  // launcher.destroy();
+</script>
+```
+
+The launcher opens a top-level NoirName widget with `noopener noreferrer`; it does not share the host page's wallet or use an iframe. Configure external HTTPS host origins in `ALLOWED_RETURN_ORIGINS` before deployment/build. Unknown requesting origins are rejected. Set the host's script CSP accordingly and serve `/embed.js` with `Cross-Origin-Resource-Policy: cross-origin`.
+
+The widget is configured for the deployed ExampleApp, not an arbitrary consumer contract. It has no cross-origin success callback. The example proves the presence of a historical claim, not a name-bound or site-bound login. Showing a requesting origin does not bind the contract call to that origin. For application policies use the constrained contract calls in [Integration](/integration).
+
+A user with no private names can choose **Verify a name**; a user with names can choose **Verify a new name**. Both navigate to NoirName's own `/app/` with a validated return URL. Secrets and names are not included in that URL. After claim, the widget reconnects and rereads private notes from the wallet.

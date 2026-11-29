@@ -1,0 +1,33 @@
+---
+title: "Public deployment"
+description: "Remote deployment prerequisites and limitations"
+---
+
+The repository includes a remote deployment path, but its funded public deployment, production proof generation and external browser-wallet acceptance have not been established by the supplied verification reports. The configured profile targets Aztec **5.2.0** and a specific historical Alpha rollup snapshot. Network versions, addresses, wallet support and canonical dependencies must be verified before use; a newer network can require a coordinated migration and artifact rebuild. Do not treat the checked-in profile as a guarantee of current compatibility.
+
+## Configuration and preflight
+
+Copy `.env.example` to `.env` and supply an HTTPS `PUBLIC_SITE_ORIGIN`, Ethereum mainnet `L1_RPC_URL`, browser-accessible `PUBLIC_L1_RPC_URL`, and compatible Aztec node URLs. Public RPC values are shipped to the browser and must not contain private credentials. Set `AZTEC_WEB_WALLET_URLS` only for trusted compatible wallets and optionally configure `ALLOWLIST_NAMES` and `ALLOWED_RETURN_ORIGINS`.
+
+```sh
+npm run check:network
+```
+
+Preflight is read-only and needs no keys. It checks the pinned node/SDK version, Ethereum chain, code and canonical rollup/Inbox/version, including separately configured public endpoints. Check CORS from the actual hosting origin independently.
+
+## Deployment
+
+Use dedicated funded deployment accounts. Configure `L1_DEPLOYER_PRIVATE_KEY` and an existing funded initializerless Schnorr account with `AZTEC_ACCOUNT_SECRET` and `AZTEC_ACCOUNT_SALT` as described in `.env.example`. The deployer prints the derived Aztec address and requires Fee Juice. Both accounts need enough funds; scripts do not fund accounts or sponsor visitors.
+
+```sh
+npm run deploy
+npm run build:public
+```
+
+The deployer repeats preflight, deploys portal, registry and ExampleApp, initializes the portal and writes a public configuration and artifacts. Partial progress is recorded in `deployments/`; a repeated deployment refuses to proceed blindly. Inspect and reconcile a partial deployment manually: automatic resumption is not implemented. Do not erase progress merely to retry.
+
+## Hosting and acceptance
+
+Serve `dist/` over HTTPS with directory indexes for `/try/`, `/app/` and `/widget/`. Configure `Cross-Origin-Opener-Policy: same-origin` and `Cross-Origin-Embedder-Policy: require-corp`, serve WASM as `application/wasm`, and configure the launcher header described in [Embedding](/embedding). `deploy/nginx.conf.example` and `public/_headers` provide examples. Browser RPC endpoints require CORS and must not expose administration methods.
+
+Before any public use, independently test the complete Send → Claim → widget → application transaction and recovery with supported funded wallets and browsers, verify fees and real proving, and arrange appropriate security review. `npm start` and Test Wallet are local development tools, not a public deployment.

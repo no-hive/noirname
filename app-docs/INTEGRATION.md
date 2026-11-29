@@ -1,3 +1,5 @@
+> Historical reference: the maintained technical documentation is in `5-mintlify-docs/`. This document may describe an earlier version or deployment.
+
 # Integrating NoirName in an Aztec contract
 
 Requires Aztec **5.2.0**. The complete compiling example is `example/src/main.nr`.

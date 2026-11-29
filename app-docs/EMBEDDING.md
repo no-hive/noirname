@@ -1,3 +1,5 @@
+> Historical reference: the maintained technical documentation is in `5-mintlify-docs/`. This document may describe an earlier version or deployment.
+
 # Widget — v0.7.2
 
 One deployment serves `/` (landing), `/try/` (widget inside the landing), `/app/` (five-step proof creation), `/widget/` (standalone wallet widget), and `/embed.js` (external launcher). The two products share deployment contracts, **not a recovery vault, plaintext records, secrets or page memory**. App writes encrypted private notes to the Aztec wallet; the widget reads them through that wallet. Returning is a real navigation.

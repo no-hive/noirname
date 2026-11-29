@@ -1,3 +1,5 @@
+> Historical reference: the maintained technical documentation is in `5-mintlify-docs/`. This document may describe an earlier version or deployment.
+
 # Third-party components
 
 IBM Plex Serif Medium is distributed under the SIL Open Font License 1.1; see `public/fonts/OFL.txt`. Font source: https://github.com/IBM/plex

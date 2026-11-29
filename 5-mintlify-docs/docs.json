@@ -2,17 +2,12 @@
   "$schema": "https://mintlify.com/docs.json",
   "name": "NoirName",
   "theme": "mint",
-  "colors": {
-    "primary": "#6C63FF",
-    "light": "#958FFF",
-    "dark": "#5149C7"
-  },
+  "colors": {"primary": "#6C63FF", "light": "#958FFF", "dark": "#5149C7"},
   "navigation": {
-    "pages": [
-      "index",
-      "architecture",
-      "guides/index",
-      "changelog"
+    "groups": [
+      {"group": "Overview", "pages": ["index", "architecture", "flows", "privacy"]},
+      {"group": "Build", "pages": ["local-development", "contracts", "integration", "recovery", "embedding"]},
+      {"group": "Operations", "pages": ["deployment", "testing", "guides/index", "changelog"]}
     ]
   }
 }

@@ -1,3 +1,5 @@
+> Historical reference: the maintained technical documentation is in `5-mintlify-docs/`. This document may describe an earlier version or deployment.
+
 # Development
 
 Pinned versions: Aztec JS / aztec-nr / Barretenberg 5.2.0, Noir 1.0.0-beta.25, Solidity 0.8.30, Foundry 1.5.1, viem 2.57.5. The lockfile pins transitive dependencies. Normal startup uses the included compiled Aztec contracts and verifies their source/artifact SHA-256 manifest.
