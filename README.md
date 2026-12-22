@@ -1,3 +1,5 @@
+<img width="2172" height="724" alt="NoirName in a bold black frame" src="https://github.com/user-attachments/assets/20abb6e9-7475-4c9c-bb2d-391faf72ec93" />
+
 # NoirName
 
 NoirName connects ENS ownership on Ethereum to a reusable private claim on Aztec. It lets an Aztec application check a user's claim without asking them to repeat the Ethereum ownership transaction.
