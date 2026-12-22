@@ -1,11 +1,11 @@
 {
   "$schema": "https://mintlify.com/schema.json",
-  "theme": "willow",
+  "theme": "mint",
   "name": "NoirName",
   "colors": {
-    "primary": "#6C63FF",
-    "light": "#958FFF",
-    "dark": "#5149C7"
+    "primary": "#526900",
+    "light": "#D4FF28",
+    "dark": "#344300"
   },
   "navigation": {
     "tabs": [
@@ -66,7 +66,22 @@
   },
   "background": {
     "color": {
-      "dark": "#141416"
+      "light": "#FAF9F4",
+      "dark": "#121110"
+    }
+  },
+  "appearance": {
+    "default": "dark",
+    "strict": true
+  },
+  "fonts": {
+    "heading": {
+      "family": "IBM Plex Serif",
+      "weight": 500
+    },
+    "body": {
+      "family": "IBM Plex Serif",
+      "weight": 400
     }
   }
 }
