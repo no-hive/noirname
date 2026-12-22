@@ -15,6 +15,17 @@ NoirName is a **local MVP**. It includes the Ethereum portal, Aztec registry, fr
 - **Public deployment:** deployment scripts exist, but a funded public deployment and production proving have not been established by the supplied reports. The remote profile targets a historical Aztec Alpha 5.2.0 snapshot; compatibility with the current network must be verified.
 - **Security and testing:** local end-to-end tests use simulated Aztec proofs. No cryptographic audit is claimed. See [testing](5-mintlify-docs/code.mdx#testing-and-verification) and [privacy and limitations](5-mintlify-docs/privacy.mdx).
 
+## How you can use it
+
+NoirName is open source under the [MIT License](LICENSE), so you can use, modify, and integrate it into your own projects while keeping the required license notice.
+
+If your application needs private ENS verification on Aztec, the registry and ExampleApp provide a starting point for an integration. The project can be adapted to your application's requirements, although the current MVP still needs integration work and public-network validation before production use.
+
+- [Contract integration](5-mintlify-docs/code.mdx#integrate-an-aztec-contract) explains how an Aztec application can check claims.
+- [Widget and embedding](5-mintlify-docs/embedding.mdx) shows how to open the current example widget from another site.
+- [Local development](5-mintlify-docs/local-development.mdx) and [public deployment](5-mintlify-docs/deployment.mdx) cover setup and deployment prerequisites.
+- [Contributing](5-mintlify-docs/guides/index.mdx) describes the repository and how to contribute improvements.
+
 ## Run locally
 
 The supported tested target is **Linux x64 with Node.js 24**. Other operating systems have not been validated for this workflow. No real funds or browser wallet extension are needed.
