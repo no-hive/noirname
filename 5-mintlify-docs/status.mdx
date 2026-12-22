@@ -1,0 +1,31 @@
+---
+title: "Project Status"
+description: "What works locally and what still needs public verification."
+icon: "point"
+---
+
+## Current stage
+
+NoirName is a **local MVP**. It includes an Ethereum portal, an Aztec registry, a frontend, a widget, and an ExampleApp. The repository documents a local browser flow using disposable networks and Test Wallet.
+
+| Area | Current status |
+| --- | --- |
+| Local MVP | Documented end-to-end flow on local Anvil and Aztec 5.2.0. |
+| Public deployment | Deployment scripts exist, but a funded public deployment is not established by the supplied reports. |
+| Wallet extensions | Integration code exists; real extension acceptance remains unverified in the supplied reports. |
+| ENS | Implemented using the ENS Registry and NameWrapper ownership checks. |
+| GWEI | Not implemented, despite the broader repository description. |
+| Integration | ExampleApp demonstrates contract checks; the widget is not a general-purpose login SDK. |
+| Security | Local testing is documented; no cryptographic audit is claimed. |
+
+## Networks and versions
+
+Local development uses Anvil chain ID `31337` and a local Aztec network. The remote deployment profile targets Ethereum mainnet and a historical Aztec Alpha snapshot pinned to SDK and node version **5.2.0**. This does not establish compatibility with the current public Aztec network. Check network versions, dependencies, addresses, and wallet support before deployment.
+
+## Test evidence
+
+The maintained [Testing](/testing) page describes unit, UI, and local end-to-end checks. Local Aztec tests use simulated proofs; they do not establish production proving. External wallet approval and funded public transactions need separate acceptance tests.
+
+The latest inspected GitHub Actions run for the main commit on November 29, 2026 passed the frontend and documentation jobs, but the Ethereum formatting check failed and the Aztec job could not find `nargo`. Contract build and test steps in those jobs were skipped. Check [GitHub Actions](https://github.com/no-hive/noirname/actions) for the latest result.
+
+No live app URL or deployed NoirName contract addresses are verified by this documentation. The repository lists a Webflow URL, which alone does not establish that the current application is deployed there.

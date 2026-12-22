@@ -1,24 +1,38 @@
 ---
-title: "Verification flows"
-description: "Create a claim or reuse an existing private claim"
+title: "E2E Flow"
+description: "From an ENS ownership check to a reusable Aztec claim."
+icon: "point"
+sidebarTitle: "E2E Flow"
 ---
 
-## Add a name: the longer flow
+NoirName has two paths: create a claim once, then reuse it with a compatible Aztec application.
 
-Start at `/try/`, connect the wallet and choose **Verify a name** if there are no names, or **Verify a new name** if there are. Both open `/app/`, which has five panels:
+## Create a claim
 
-1. **Connect:** connect the Ethereum and Aztec test accounts with Test Wallet in local mode. In public mode the external wallet flows are separate.
-2. **Name + Check:** enter an ENS name. The frontend normalizes it and reads the portal's owner check. If the connected Aztec wallet already has the verified name, the local flow skips creating another claim.
-3. **Send:** confirm the Ethereum transaction. The portal rechecks ownership and sends the L1-to-L2 message. The UI waits for the receipt and message readiness.
-4. **Claim:** confirm the Aztec transaction, consuming the message and creating private notes.
-5. **Verified:** return to the originating widget or start another name. Return is a navigation, not a transfer of the secret.
+<Steps>
+  <Step title="Connect">
+    Open the local Try page and connect Test Wallet. It represents separate Ethereum and Aztec test accounts. In public mode, Ethereum and Aztec wallets connect separately.
+  </Step>
+  <Step title="Check the ENS name">
+    Enter a complete ENS name. The frontend normalizes it and checks the portal's current owner. If the connected Aztec wallet already has a matching verified name, the flow can reuse that claim.
+  </Step>
+  <Step title="Send on Ethereum">
+    The portal rechecks ownership in the transaction and sends an L1-to-L2 message. The application waits for the transaction and for the message to become available on Aztec.
+  </Step>
+  <Step title="Claim on Aztec">
+    The Aztec wallet consumes the message and creates a private claim and private display notes. An optional encrypted recovery file can help resume an interrupted flow.
+  </Step>
+  <Step title="Return to the widget">
+    The user returns to the widget, which reads the private notes through the wallet. The return navigation does not pass the claim secret to the other page.
+  </Step>
+</Steps>
 
-If the process is interrupted, an optional encrypted recovery file can restore the L1-to-L2 process. See [Recovery](/recovery).
+## Use an existing claim
 
-## Use an existing name: the shorter flow
+Connect the Aztec wallet, select a verified name, and confirm the ExampleApp transaction. No new Ethereum transaction is needed. The included ExampleApp checks for a claim; it does not implement a name-bound or site-bound login.
 
-The `/try/` inline widget and `/widget/` standalone widget have four panels: connect Aztec/Test Wallet, choose a verified name, confirm the ExampleApp transaction, and see the mined transaction hash. No new Ethereum transaction or claim is required. Reading names is not a transaction.
+<Frame>
+  In the local MVP, `alice.eth` and `wrapped.eth` are test fixtures. Restarting the disposable networks removes their local claims.
+</Frame>
 
-The ExampleApp verifies the existence of a claim. Its `enter` call does not establish a named, site-bound login. The selection is checked locally against the claim namehash, and the application contract receives the result of the claim predicate rather than the displayed name.
-
-In the local MVP `alice.eth` and `wrapped.eth` are test fixtures owned by the same deterministic Ethereum account; `alice.eth` is prefilled. Resetting the networks removes local claims and invalidates recovery files tied to that deployment.
+See [Privacy and Limitations](/privacy) for what the flow reveals and [Recovery](/recovery) for interrupted sessions.

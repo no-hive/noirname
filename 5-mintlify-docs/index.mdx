@@ -1,16 +1,52 @@
 ---
 title: "NoirName"
-description: "An ENS ownership claim on Aztec"
+description: "Turn an ENS ownership check into a reusable private claim on Aztec."
+icon: "point"
+sidebarTitle: "Concept"
 ---
 
-NoirName is a prototype that turns an Ethereum ENS ownership check into a private claim on Aztec. The claim can later be used by an Aztec application without repeating the Ethereum transaction. It is evidence of control at the time of the L1 transaction, not proof of current ownership.
+## The challenge
 
-The local MVP runs disposable Ethereum and Aztec networks and supplies one built-in **Test Wallet**. That name represents two distinct test accounts, one on each network. No browser extension or real funds are needed. Start the project using the repository README, then visit `/try/`.
+An ENS name is a public identity. A person may want to prove that they controlled a name without sharing that name with every application they use.
 
-- [Architecture](/architecture): contracts, messages, wallets and components.
-- [Verification flows](/flows): add a name or use an existing claim.
-- [Local development](/local-development): services, configuration and reset.
-- [Contract integration](/integration): use claims in an Aztec application.
-- [Privacy and limitations](/privacy): what is public and what a claim means.
+## The solution
 
-The included ExampleApp checks for a claim; it does not implement site-specific login or grant access to a real service. Public deployment and real browser-wallet acceptance remain unverified in the supplied reports.
+NoirName connects an Ethereum ownership check to a private claim on Aztec. The user sends an Ethereum transaction, claims the message on Aztec, and can then use the claim with a compatible application without repeating the Ethereum transaction.
+
+The claim records control **at the time of the Ethereum transaction**. It does not automatically follow later transfers, expiration, or revocation.
+
+<Warning>
+NoirName is a local MVP. A funded public deployment, real production proving, and acceptance with external wallet extensions have not been established. GWEI support is not implemented.
+</Warning>
+
+## NoirName features
+
+<CardGroup cols={2}>
+  <Card title="Ethereum ownership check" icon="link">
+    The portal checks the ENS Registry record owner or NameWrapper owner before sending an L1-to-L2 message.
+  </Card>
+  <Card title="Private Aztec claim" icon="lock">
+    The connected Aztec wallet claims that message and stores private notes for later use.
+  </Card>
+  <Card title="Reusable verification" icon="check">
+    An Aztec application can check a claim without requiring another Ethereum transaction.
+  </Card>
+  <Card title="Example widget" icon="window">
+    Try the flow locally with a widget and ExampleApp. The example is not a general-purpose login service.
+  </Card>
+</CardGroup>
+
+<Frame>
+  Start with the [E2E Flow](/flows) to see each step, then check [Project Status](/status) before building on NoirName.
+</Frame>
+
+## Ready to explore?
+
+<CardGroup cols={2}>
+  <Card title="Run Locally" icon="terminal" href="/local-development">
+    Start the disposable Ethereum and Aztec networks and try the MVP with Test Wallet.
+  </Card>
+  <Card title="Integrate a Contract" icon="code" href="/integration">
+    See how an Aztec application can use the registry's claim checks.
+  </Card>
+</CardGroup>

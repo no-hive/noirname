@@ -1,13 +1,72 @@
 {
-  "$schema": "https://mintlify.com/docs.json",
+  "$schema": "https://mintlify.com/schema.json",
+  "theme": "willow",
   "name": "NoirName",
-  "theme": "mint",
-  "colors": {"primary": "#6C63FF", "light": "#958FFF", "dark": "#5149C7"},
+  "colors": {
+    "primary": "#6C63FF",
+    "light": "#958FFF",
+    "dark": "#5149C7"
+  },
   "navigation": {
-    "groups": [
-      {"group": "Overview", "pages": ["index", "architecture", "flows", "privacy"]},
-      {"group": "Build", "pages": ["local-development", "contracts", "integration", "recovery", "embedding"]},
-      {"group": "Operations", "pages": ["deployment", "testing", "guides/index", "changelog"]}
+    "tabs": [
+      {
+        "tab": "Docs",
+        "groups": [
+          {
+            "group": "Overview",
+            "icon": "compass",
+            "pages": [
+              "index",
+              "flows",
+              "status",
+              "privacy",
+              "future-development"
+            ]
+          },
+          {
+            "group": "Code",
+            "icon": "code",
+            "pages": [
+              "architecture",
+              "contracts",
+              "integration",
+              "testing",
+              "guides/index",
+              "changelog"
+            ]
+          },
+          {
+            "group": "Guides",
+            "icon": "book",
+            "pages": [
+              "local-development",
+              "wallets",
+              "recovery",
+              "embedding",
+              "deployment"
+            ]
+          }
+        ]
+      }
     ]
+  },
+  "icons": {
+    "library": "tabler"
+  },
+  "navbar": {
+    "links": [
+      {
+        "href": "https://github.com/no-hive/noirname",
+        "label": "GITHUB REPO"
+      }
+    ]
+  },
+  "metadata": {
+    "timestamp": true
+  },
+  "background": {
+    "color": {
+      "dark": "#141416"
+    }
   }
 }

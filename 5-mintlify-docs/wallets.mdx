@@ -1,0 +1,30 @@
+---
+title: "Wallets and Networks"
+description: "Local Test Wallet, external wallet integration, and network boundaries."
+icon: "point"
+---
+
+## Local Test Wallet
+
+The local MVP presents one Test Wallet backed by two different accounts: a deterministic Ethereum test account and an Aztec test account. It operates only with the local configuration and disposable networks. No browser extension or real funds are needed.
+
+## Ethereum wallet
+
+The external flow uses an injected `window.ethereum` provider, requests an account, checks the configured chain, and attempts to switch or add the network when needed. This is real provider integration code, but the supplied reports do not establish manual acceptance with an installed extension.
+
+## Aztec wallet
+
+The external flow uses the Aztec Wallet SDK to discover enabled extensions and configured web wallets, establish a channel, request capabilities, select an account, and check network compatibility. It is pinned to SDK 5.2.0; compatibility with current wallet releases must be tested.
+
+## WalletConnect
+
+The [WalletConnect adapter](https://github.com/no-hive/noirname/tree/main/integrations/walletconnect) is a prototype and is **not connected** to the current application.
+
+## Network scope
+
+| Mode | Ethereum | Aztec |
+| --- | --- | --- |
+| Local | Anvil, chain ID 31337 | Disposable local Aztec 5.2.0 network |
+| Prepared remote profile | Ethereum mainnet, chain ID 1 | Historical Alpha 5.2.0 snapshot; current compatibility unverified |
+
+The remote path requires compatible endpoints, deployed contracts, a funded Ethereum wallet, and supported Aztec fee payment. It has not been accepted end to end on a public network. See [Public Deployment](/deployment).
