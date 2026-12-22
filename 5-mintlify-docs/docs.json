@@ -19,20 +19,15 @@
               "index",
               "flows",
               "status",
-              "privacy",
-              "future-development"
+              "privacy"
             ]
           },
           {
             "group": "Code",
             "icon": "code",
             "pages": [
-              "architecture",
-              "contracts",
-              "integration",
-              "testing",
-              "guides/index",
-              "changelog"
+              "code",
+              "guides/index"
             ]
           },
           {

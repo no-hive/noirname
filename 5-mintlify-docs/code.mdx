@@ -1,0 +1,200 @@
+---
+title: "Code"
+description: "Architecture, contracts, integration, and testing."
+icon: "point"
+---
+
+This page brings together the NoirName implementation, contract interfaces, integration examples, and verification commands. The code targets Aztec 5.2.0; public network compatibility must be checked before deployment.
+
+## Architecture
+
+NoirName has no application backend holding users' names or claim secrets. The browser, Ethereum contracts, Aztec contracts, and the user's wallet/PXE perform the flow. The local development processes also provide RPC endpoints and a static frontend.
+
+### Components
+
+| Component | Responsibility |
+| --- | --- |
+| Frontend `/app/` | Normalize a name, check ownership, create a secret, send the L1 transaction, and claim on Aztec. |
+| Frontend `/try/` and `/widget/` | Read verified private name notes and submit a claim check to the configured ExampleApp. |
+| Ethereum `NamePortal` | Check the ENS Registry record owner or NameWrapper owner and send a message through Aztec Inbox. |
+| Aztec `NoirNameRegistry` | Consume the message, create private claim and name notes, and provide constrained predicates to applications. |
+| `ExampleApp` | Demonstrate an atomic registry check, plus allowlist, one-use, pseudonym and voting examples. |
+| Wallet/PXE | Hold account keys, discover private notes, prepare witnesses and prove or simulate transactions. |
+
+Ethereum and Aztec use different accounts. Locally, Test Wallet groups a deterministic Ethereum account and a separate funded Aztec account under one UI connection. The deployment script uses local ENS fixtures; public deployment instead pins ENS Registry and NameWrapper.
+
+### Message and claim
+
+1. The browser normalizes the name with `viem/ens`, calculates the full ENS namehash, creates a random field secret and computes its secret hash.
+2. `NamePortal.bridge(nameHash, secretHash)` rechecks ownership in the Ethereum transaction and sends an L1-to-L2 message. Its content is `uint256(sha256(abi.encodeWithSignature("mint_to_private(bytes32)", nameHash))) >> 8`. The portal emits the message leaf and index.
+3. The Aztec registry consumes the message using the portal, secret and index, and creates a private, non-transferable ClaimNote for the Aztec caller. The secret is a bearer credential until consumed.
+4. Private NameNotes hold display metadata. The widget reads wallet notes, strictly decodes and normalizes the name, and verifies its full namehash against the claim. Display metadata itself is not a constrained ownership proof.
+5. For a protected operation the wallet prepares an owner-bound capsule and an AuthWit for the exact nested registry call. The application checks the claim inside the same transaction as its protected effect.
+
+The widget and App exchange no recovery records or page memory. App writes private notes; the widget discovers them through its own wallet/PXE session. Returning is a normal navigation.
+
+The included ExampleApp's `enter` verifies a claim but has no business effect. The voting example records a public tally. See the contract reference and integration examples below.
+
+## Contract reference
+
+### Ethereum NamePortal
+
+`1-ethereum-contracts/src/NamePortal.sol` is compiled with Solidity 0.8.30. Its constructor accepts explicit ENS Registry and NameWrapper addresses and requires both to contain code. The deployer initializes the portal once with the Aztec governance registry and private registry address; initialization checks the canonical rollup and Inbox. The portal is coupled to the configured rollup version.
+
+| Entry point | Meaning |
+| --- | --- |
+| `ownerOf(bytes32)` | ENS Registry owner, or the NameWrapper token owner when the record is wrapped. |
+| `contentHash(bytes32)` | Deterministic content for the Aztec message. |
+| `bridge(bytes32, bytes32)` | Recheck ownership and send a message using the namehash and secret hash; return message hash and index. |
+| `enter_noirname(bytes32, bytes32)` | Compatibility entry point with the same bridge effect; returns `true`. |
+
+`Initialized` records dependencies and `NameBridged` records the owner, namehash, message hash, index and secret hash. Zero and out-of-field secret hashes are rejected. The secret itself is never sent to Ethereum.
+
+### Aztec NoirNameRegistry
+
+`2-aztec-net-contracts/registry` is pinned to Aztec 5.2.0. `claim` consumes the L1-to-L2 message and creates an owner-scoped ClaimNote. It also stores up to 255 UTF-8 bytes of display metadata in up to three encrypted NameNote chunks. The circuit does not recompute ENS normalization or namehash from this metadata; the widget validates it against the ClaimNote before display.
+
+Constrained methods are the authorization boundary:
+
+- `assert_has_claim` and `assert_in_set` check claim possession or allowlist membership.
+- `use_claim_once` and `use_claim_in_set_once` additionally consume a scoped one-use nullifier.
+- `get_app_pseudonym` returns an application-specific pseudonym for the selected claim.
+
+`list_claim_keys`, `list_claims`, `list_name_chunks` and `prepare_witness` are unconstrained wallet utilities, not proofs to trust in an application contract. See the integration section below for authorization and witness preparation.
+
+### ExampleApp
+
+`2-aztec-net-contracts/example` pins its registry and allowlist root. `enter` calls `assert_has_claim` in a private transaction, but has no subsequent business effect. Other methods demonstrate allowlist checks, one-use claims and pseudonyms. `vote` checks membership and one-use, then enqueues a public vote tally; the election ID and candidate become public. It is a demo, not a complete election system.
+
+## Integrate an Aztec contract
+
+Requires Aztec **5.2.0**. The complete compiling example is `example/src/main.nr`.
+
+### 1. Add a dependency and pin the registry
+
+```toml
+[dependencies]
+aztec = { git = "https://github.com/AztecProtocol/aztec-nr", tag = "v5.2.0", directory = "aztec" }
+noirname_registry = { path = "../registry" } # adapt to your workspace
+```
+
+Import `noirname_registry::NoirNameRegistry`. Store its trusted deployed address in `PublicImmutable<AztecAddress, Context>`. Do not accept an arbitrary registry address from a user. For list gating, also store or otherwise authenticate the allowlist root.
+
+### 2. Call one of these inside your private function
+
+```noir
+// `registry` and `root` must come from the application's trusted configuration.
+let holder = self.msg_sender();
+
+// A. Has a claim:
+self.call(NoirNameRegistry::at(registry)
+    .assert_has_claim(holder, action_scope, authwit_nonce));
+
+// B. Name belongs to the application's allowlist:
+self.call(NoirNameRegistry::at(registry)
+    .assert_in_set(holder, root, action_scope, authwit_nonce));
+
+// C. Once per claim, this application, and this action_scope:
+self.call(NoirNameRegistry::at(registry)
+    .use_claim_once(holder, action_scope, authwit_nonce));
+
+// D. Stable identifier for the selected claim in this application:
+let pseudonym = self.call(NoirNameRegistry::at(registry)
+    .get_app_pseudonym(holder, authwit_nonce));
+```
+
+Choose **one** call for a given permission. Each delegated call consumes its AuthWit. Use a fresh nonce for another call; do not copy all four calls into one flow with the same nonce.
+
+For an allowlisted vote, use the combined method:
+
+```noir
+self.call(NoirNameRegistry::at(registry)
+    .use_claim_in_set_once(holder, root, election_id, authwit_nonce));
+// Execute the vote effect in this same transaction.
+```
+
+The application must bind `holder` to its authenticated actor, derive the relevant action scope, and perform the protected effect in that same transaction. An external user-supplied boolean or a previous standalone check is not an authorization.
+
+`action_scope` is the budget being consumed: e.g. one election ID. Do not include a user's candidate choice, timestamp or authorization nonce if those would allow the same user to acquire a new budget. Separate multiple features with their own fixed domain/tag before constructing their scope. The example app is intentionally a small demo; production elections also need open/close and policy checks.
+
+### 3. Prepare local wallet data and authorize the nested call
+
+Below, `registry` and `app` are generated JS contract bindings connected to the user's **trusted wallet**. `owner` is its Aztec account. Claim selection and Merkle proof construction belong in that wallet/local NoirName integration, not a server.
+
+```js
+import { Fr } from '@aztec/foundation/curves/bn254';
+import { claimCapsule } from './src/claims.mjs';
+
+const scope = new Fr(7);              // same scope the app will use
+const nonce = Fr.random();            // fresh authorization, not the one-use budget
+const capsule = await claimCapsule({
+  registry: registry.address,
+  owner,
+  app: app.address,
+  scope,
+  nonce,
+  key: selectedClaimKey,              // wallet-local secret selector
+  proof: memberProof,                 // { leafIndex, siblings }; omit for non-list checks
+});
+
+// EXACT registry call the app will make; caller is the app, not the user's account.
+const nested = registry.methods.assert_has_claim(owner, scope, nonce);
+const auth = await wallet.createAuthWit(owner, {
+  caller: app.address,
+  call: await nested.getFunctionCall(),
+});
+
+await app.methods.enter(scope, nonce)
+  .with({ authWitnesses: [auth], capsules: [capsule] })
+  .send({ from: owner });
+```
+
+The JS example assumes bindings generated with Aztec 5.2.0. It has not been run against a deployed wallet/network in this delivery. It is not a replacement for the wallet's normal fee and capability setup.
+
+For `assert_in_set`, authorize that exact function with the app's actual root; for `use_claim_once`, authorize that function instead. For `vote`, authorize `use_claim_in_set_once(owner, root, electionId, nonce)` and supply the corresponding membership capsule. For `get_app_pseudonym`, prepare the capsule with **scope zero**, matching its implementation.
+
+Alternatively, the trusted NoirName wallet code can locally simulate `prepare_witness(owner, app, scope, nonce, key, index, siblings)`. That utility writes the same capsule without a transaction. It must be executed in the same wallet/PXE that later proves the call. `list_claim_keys(owner, page)` is a paginated wallet utility for selecting a claim; never send its output to a backend or include it in consumer contract arguments.
+
+### 4. Build a list
+
+```js
+import { buildAllowlist } from './src/claims.mjs';
+const tree = await buildAllowlist(normalizedEnsNamehashes);
+// Pin tree.root in the application's policy.
+const memberProof = tree.proof(memberIndex);
+```
+
+The MVP supports an **ordered depth-8 tree: up to 256 names**. Each bytes32 namehash is split into two big-endian u128s, hashed as a domain-separated leaf; unused leaves are Field zero. Branches have a different domain. Publish the full list/tree data so users can construct witnesses locally; requesting a specific proof from your backend can reveal which member they are. Never pass the member index/path through your contract's inputs.
+
+An app receives only successful verification, a one-use nullifier effect, or an app pseudonym. Its contract author cannot read the ENS name from private note storage simply by owning the app. However, a one-member list identifies the name by inference. Public effects and an app's own frontend can also disclose information. Review what the wallet is asked to reveal.
+
+### 5. Pseudonyms and repeat actions
+
+- A pseudonym is stable **per selected claim and app**, not per person or name. Another claim yields another pseudonym.
+- Registry action nullifiers exclude the AuthWit nonce, so a fresh authorization cannot bypass the one-use rule.
+- Different applications receive different scoped IDs; do not publish claim selectors as a shared identifier.
+- Returning a pseudonym from a private call does not publish it. If you store it publicly, that linkage becomes public.
+- A claim attests historical ownership. It does not track ENS transfers or expiration.
+
+
+### Private wallet labels (v0.7.0)
+
+App uses `claim(namehash_hi, namehash_lo, secret, message_index, name_words: [Field; 9], name_length: u32)`. `encodeName` in `src/name-labels.mjs` packs up to 255 normalized UTF-8 bytes into nine 31-byte big-endian field words, zero-padded. Claim atomically stores owner-scoped NameNote chunks alongside the constrained ClaimNote. `listVerifiedNames(registry, owner)` reads private utility pages (`list_claims`, `list_name_chunks`), decodes and validates labels against the full ClaimNote namehash. Do not treat utility results or name metadata as a contract proof; call the constrained predicates above for authorization. The widget has no Ethereum/recovery dependency. Deploy portal, registry and ExampleApp together after this ABI change.
+
+## Testing and verification
+
+The repository pins Node 24, Aztec JS/aztec-nr/Barretenberg 5.2.0, Noir 1.0.0-beta.25, Foundry 1.5.1, Solidity 0.8.30 and viem 2.57.5. `npm run build:aztec` requires the matching external Aztec toolchain. Normal local startup validates checked-in Aztec artifacts against the source/artifact manifest.
+
+```sh
+npm run test:unit
+npm run test:flow
+npm run test:e2e
+npm run build
+```
+
+`test:unit` builds L1 artifacts and runs JavaScript tests. `test:flow` exercises the UI in a simulated DOM with mocked wallet and network boundaries. `test:e2e` creates separate local Anvil and Aztec networks and exercises real local L1/L2 transaction paths, using simulated Aztec proofs. `npm test -- --suite unit|l1|ui|aztec|e2e` selects the corresponding suites; inspect `scripts/test.mjs` for the current mapping.
+
+The local MVP was exercised in Chromium through Test Wallet, Ethereum Send, Aztec Claim and ExampleApp. The E2E suite also checks rediscovery of private notes in a fresh wallet/PXE session. These results do not establish compatibility with external extensions, other OSes, real production proofs or a public deployment.
+
+Noir/TXE tests require the pinned compiler and a running compatible TXE; the older reproduction command and raw reports are retained in `app-docs/DEVELOPMENT.md` and `app-docs/` verification directories. Those reports are historical snapshots, not evidence of a new run. The isolated `npm run start:wallet-test` mode is an older opt-in extension test and does not replace the local MVP flow.
+

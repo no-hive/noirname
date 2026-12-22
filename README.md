@@ -14,7 +14,7 @@ NoirName is a **local MVP**. It includes the Ethereum portal, Aztec registry, fr
 - **GWEI:** not yet implemented.
 - **Wallets:** code for external Ethereum and Aztec wallets exists, but real extension acceptance has not been established by the supplied reports. WalletConnect is a separate prototype and is not integrated into the current app.
 - **Public deployment:** deployment scripts exist, but a funded public deployment and production proving have not been established by the supplied reports. The remote profile targets a historical Aztec Alpha 5.2.0 snapshot; compatibility with the current network must be verified.
-- **Security and testing:** local end-to-end tests use simulated Aztec proofs. No cryptographic audit is claimed. See [testing](5-mintlify-docs/testing.mdx) and [privacy and limitations](5-mintlify-docs/privacy.mdx).
+- **Security and testing:** local end-to-end tests use simulated Aztec proofs. No cryptographic audit is claimed. See [testing](5-mintlify-docs/code.mdx#testing-and-verification) and [privacy and limitations](5-mintlify-docs/privacy.mdx).
 
 ## Run locally
 
@@ -59,4 +59,4 @@ Stop both processes with `Ctrl+C`. Local networks are disposable: restarting the
 
 For ports, troubleshooting, and development details, see [local development](5-mintlify-docs/local-development.mdx). For public deployment prerequisites and limitations, see [deployment](5-mintlify-docs/deployment.mdx).
 
-[Documentation](5-mintlify-docs/index.mdx) · [Contract integration](5-mintlify-docs/integration.mdx) · [License](LICENSE)
+[Documentation](5-mintlify-docs/index.mdx) · [Contract integration](5-mintlify-docs/code.mdx#integrate-an-aztec-contract) · [License](LICENSE)

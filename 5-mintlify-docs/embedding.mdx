@@ -24,6 +24,6 @@ Or mount it explicitly:
 
 The launcher opens a top-level NoirName widget with `noopener noreferrer`; it does not share the host page's wallet or use an iframe. Configure external HTTPS host origins in `ALLOWED_RETURN_ORIGINS` before deployment/build. Unknown requesting origins are rejected. Set the host's script CSP accordingly and serve `/embed.js` with `Cross-Origin-Resource-Policy: cross-origin`.
 
-The widget is configured for the deployed ExampleApp, not an arbitrary consumer contract. It has no cross-origin success callback. The example proves the presence of a historical claim, not a name-bound or site-bound login. Showing a requesting origin does not bind the contract call to that origin. For application policies use the constrained contract calls in [Integration](/integration).
+The widget is configured for the deployed ExampleApp, not an arbitrary consumer contract. It has no cross-origin success callback. The example proves the presence of a historical claim, not a name-bound or site-bound login. Showing a requesting origin does not bind the contract call to that origin. For application policies use the constrained contract calls in [Integration](/code#integrate-an-aztec-contract).
 
 A user with no private names can choose **Verify a name**; a user with names can choose **Verify a new name**. Both navigate to NoirName's own `/app/` with a validated return URL. Secrets and names are not included in that URL. After claim, the widget reconnects and rereads private notes from the wallet.

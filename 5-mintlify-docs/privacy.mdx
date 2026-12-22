@@ -1,13 +1,31 @@
 ---
-title: "Privacy and limitations"
-description: "What claims prove and what remains observable"
+title: "Privacy"
+description: "How NoirName keeps claims and names private on Aztec."
 icon: "point"
 ---
 
-The Ethereum transaction exposes its sender, the namehash, secret hash and bridge metadata. A namehash is not encryption: observers can test guesses. Timing, network metadata and small anonymity sets may correlate activity across networks. Private name notes are encrypted and readable by the wallet and trusted NoirName UI; a malicious frontend can steal secrets regardless of contract privacy.
+NoirName is designed to let an Aztec application verify a claim without receiving the user's ENS name. It separates the public Ethereum ownership check from private claim use on Aztec.
 
-A claim attests control at the time of the Ethereum transaction. ENS transfers, expiration and revocation do not invalidate it. For an unwrapped name the portal checks the ENS Registry record owner/controller, which is not a separate registrar ownership proof. GWEI names are not implemented.
+## Private claims and names
 
-A name can produce multiple claims. One-use nullifiers are per claim, application and action scope, not per human or ENS name. Application pseudonyms are per selected claim and application. A one-member allowlist or public application effects can identify or correlate users by inference.
+After the Ethereum transaction, the user claims its message on Aztec. The registry creates a private, non-transferable claim note and encrypted private name notes for the wallet. The NoirName widget reads the user's notes through the connected wallet and checks the displayed name against the authenticated claim.
 
-The local network uses simulated proofs and publicly known test keys. It is for development only. Public deployment, real production proving, external wallet acceptance and a cryptographic audit are not established by the local tests.
+An application's contract can check for a claim or allowlist membership without receiving the ENS name as an input. The included ExampleApp checks that a claim exists; it does not establish a named or site-bound login. A third-party frontend may still ask a user to disclose information.
+
+## Reuse and application-specific identity
+
+Once a claim exists, it can be used in a compatible Aztec application without another Ethereum ownership transaction. The registry also provides an application-specific pseudonym for a selected claim and methods for scoped one-use checks. A pseudonym is per claim and application, not per person or ENS name; multiple claims for the same name are possible.
+
+## Recovery and secrets
+
+The claim secret is generated in the browser and is not sent to Ethereum. Until the message is consumed, anyone who obtains that secret can claim it. An optional recovery file encrypts the information needed to resume an interrupted flow; keep both the file and its wallet signature private. See [Recovery](/recovery).
+
+## What remains public
+
+The Ethereum transaction exposes its sender, the ENS namehash, secret hash, and bridge metadata. A namehash is not encryption: someone can hash candidate names and compare them. Timing, network metadata, small anonymity sets, an application's public effects, or a small allowlist can also reveal or correlate information. The included voting example publishes the election ID and vote tally.
+
+The user's wallet and the trusted NoirName UI can access private name data. A malicious frontend can steal secrets or disclose information, regardless of contract privacy.
+
+<Note>
+A claim records control at the time of the Ethereum transaction; it does not automatically track later ENS transfers, expiration, or revocation. Local tests use simulated proofs and do not establish production privacy or replace an independent audit.
+</Note>
