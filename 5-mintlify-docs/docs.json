@@ -13,26 +13,13 @@
         "tab": "Docs",
         "groups": [
           {
-            "group": "Overview",
-            "icon": "compass",
+            "group": "Documentation",
             "pages": [
               "index",
               "flows",
+              "privacy",
               "status",
-              "privacy"
-            ]
-          },
-          {
-            "group": "Code",
-            "icon": "code",
-            "pages": [
-              "code"
-            ]
-          },
-          {
-            "group": "Guides",
-            "icon": "book",
-            "pages": [
+              "code",
               "guides/index"
             ]
           }

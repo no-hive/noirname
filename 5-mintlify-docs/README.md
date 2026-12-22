@@ -1,3 +1,3 @@
-# Mintlify documentation
+# Documentation
 
-The `docs.json` navigation defines the maintained technical documentation. Run the Mintlify CLI from this directory to preview it. Historical release reports remain under `app-docs/` in the repository.
+`docs.json` defines the published Mintlify navigation. The root README covers local startup and development.
