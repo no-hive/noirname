@@ -17,7 +17,7 @@ try{
   const response=await fetch(base+route,{signal:AbortSignal.timeout(60000)});
   if(!response.ok||response.headers.get('cross-origin-embedder-policy')!=='require-corp')throw new Error(`${route}: HTTP or isolation headers failed`);
   if(route==='/config.json'){const config=await response.json();if(config.chainId!==31337||!config.registry||!config.app)throw new Error('Invalid config')}
-  if(route==='/try/'){const html=await response.text();if(!html.includes('data-widget="inline"')||!html.includes('/src/entry.mjs')||html.includes('data-noirname'))throw new Error('Try must load the actual inline widget');}
+  if(route==='/try/'){const html=await response.text();if(html.includes('data-widget="inline"')||!html.includes('/src/entry.mjs')||html.includes('data-noirname'))throw new Error('Try must load the full application');}
   if(route==='/app/'&&!(await response.text()).includes('/src/entry.mjs'))throw new Error('Full app entry missing');
   if(['/app','/try','/widget'].includes(route)&&new URL(response.url).pathname!==route+'/')throw new Error('Missing directory redirect: '+route);
   if(route==='/embed.js'&&response.headers.get('cross-origin-resource-policy')!=='cross-origin')throw new Error('Missing cross-origin embed resource header');

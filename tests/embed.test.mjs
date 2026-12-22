@@ -7,7 +7,7 @@ import {registrationUrl,widgetUrl,validateSiteOrigin,safeReturnUrl,requestingSit
 test('New names always use the configured NoirName /app, including an external host context',()=>{
   const config={siteOrigin:'https://names.example'};
   assert.equal(registrationUrl(config,'https://shop.example'),'https://names.example/app/?from=widget');
-  assert.equal(widgetUrl(config,'https://shop.example'),'https://names.example/try/?resume=1');
+  assert.equal(widgetUrl(config,'https://shop.example'),'https://names.example/widget/?resume=1');
   assert.equal(registrationUrl({local:true},'http://localhost:5173'),'http://localhost:5173/app/?from=widget');
 });
 test('Canonical domain rejects credentials, paths, unsafe schemes and non-local HTTP',()=>{
@@ -45,13 +45,13 @@ test('Manual mount keeps registration host fixed and inserts labels as text',()=
 
 test('Try mounts the real wallet widget inline instead of showing a launch link',()=>{
   const html=fs.readFileSync(new URL('../try/index.html',import.meta.url),'utf8');
-  assert.match(html,/id="app" data-widget="inline"/);
+  assert.match(html,/id="app" aria-label="NoirName application"/);
   assert.match(html,/type="module" src="\/src\/entry.mjs"/);
   assert.doesNotMatch(html,/data-noirname|Open NoirName|<iframe/);
 });
 
 test('Return targets cannot become arbitrary open redirects',()=>{
- const config={siteOrigin:'https://names.example',allowedReturnOrigins:['https://shop.example']},fallback='https://names.example/try/?resume=1';
+ const config={siteOrigin:'https://names.example',allowedReturnOrigins:['https://shop.example']},fallback='https://names.example/widget/?resume=1';
  for(const unsafe of ['javascript:alert(1)','//evil.example','https://names.example.evil.example','https://user:pw@shop.example','https://names.example/app/?return=https://evil.example','https://shop.example/#secret'])assert.equal(safeReturnUrl(unsafe,config,'https://names.example'),fallback);
  assert.equal(safeReturnUrl('https://shop.example/account?step=1',config,'https://names.example'),'https://shop.example/account?step=1');
  const url=registrationUrl(config,'https://names.example','https://names.example/widget/?site=https%3A%2F%2Fshop.example');assert.equal(new URL(url).pathname,'/app/');assert.match(new URL(url).searchParams.get('return'),/widget/);

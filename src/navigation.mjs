@@ -16,11 +16,11 @@ export function registrationUrl(config,currentOrigin,returnTo) {
   return url.href;
 }
 export function widgetUrl(config,currentOrigin) {
-  return new URL('/try/?resume=1',noirnameOrigin(config,currentOrigin)).href;
+  return new URL('/widget/?resume=1',noirnameOrigin(config,currentOrigin)).href;
 }
 // Only explicitly configured HTTPS origins (or this site's widget routes) can be return targets.
 export function safeReturnUrl(value,config,currentOrigin){
-  const own=noirnameOrigin(config,currentOrigin),fallback=new URL('/try/?resume=1',own).href;
+  const own=noirnameOrigin(config,currentOrigin),fallback=new URL('/widget/?resume=1',own).href;
   if(!value)return fallback;
   try{
     const url=new URL(value,own);

@@ -13,6 +13,6 @@ try {
   const code=await client.getCode({address:config.portal});if(!code||code==='0x')throw new Error('Portal is missing; the networks may have restarted.');
   process.env.L1_RPC_TARGET=l1;process.env.AZTEC_RPC_TARGET=l2;
   const {createServer}=await import('vite');const server=await createServer({root,server:{host:'127.0.0.1',port:5173,strictPort:true}});await server.listen();
-  console.log('NoirName: http://localhost:5173/app/');
+  console.log('NoirName: http://localhost:5173/try/');
   for(const signal of ['SIGINT','SIGTERM'])process.once(signal,()=>server.close().finally(()=>process.exit(0)));
 }catch(error){console.error(`Local app cannot start: ${error.message}. Start networks and run npm run local:setup.`);process.exitCode=1}

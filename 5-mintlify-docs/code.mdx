@@ -14,8 +14,8 @@ NoirName has no application backend holding users' names or claim secrets. The b
 
 | Component | Responsibility |
 | --- | --- |
-| Frontend `/app/` | Normalize a name, check ownership, create a secret, send the L1 transaction, and claim on Aztec. |
-| Frontend `/try/` and `/widget/` | Read verified private name notes and submit a claim check to the configured ExampleApp. |
+| Frontend `/try/` and `/app/` | Normalize a name, check ownership, create a secret, send the L1 transaction, and claim on Aztec. |
+| Frontend `/widget/` | Read verified private name notes and submit a claim check to the configured ExampleApp. |
 | Ethereum `NamePortal` | Check the ENS Registry record owner or NameWrapper owner and send a message through Aztec Inbox. |
 | Aztec `NoirNameRegistry` | Consume the message, create private claim and name notes, and provide constrained predicates to applications. |
 | `ExampleApp` | Demonstrate an atomic registry check, plus allowlist, one-use, pseudonym and voting examples. |

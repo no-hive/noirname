@@ -1,19 +1,8 @@
 ---
-title: "Contributing"
-description: "Repository layout and contribution workflow"
-icon: "point"
+title: "Run and develop"
+description: "Get started with the repository"
 ---
 
-The root README covers local startup. The primary code lives in:
+Follow the [repository README](https://github.com/no-hive/noirname#readme) for local startup, tests, repository layout and remote deployment notes. The local `/try/` page contains the claim flow. The separate `/widget/` flow targets ExampleApp; integrating another application requires development.
 
-| Path | Purpose |
-| --- | --- |
-| `1-ethereum-contracts/` | NamePortal and local ENS fixtures. |
-| `2-aztec-net-contracts/` | Registry, notes, ExampleApp and Noir tests. |
-| `src/`, `app/`, `try/`, `widget/` | Shared browser logic and UI entry points. |
-| `scripts/` | Local networks, deployment, builds and test runners. |
-| `5-mintlify-docs/` | Maintained documentation site. |
-| `app-docs/` | Earlier technical documents and historical verification artifacts. |
-| `4-widget/`, `integrations/walletconnect/` | Earlier prototypes, not the current local MVP path. |
-
-For a change, inspect the relevant contract and tests, keep SDK, Noir sources and processed artifacts compatible, run the relevant checks from [Code: Testing and verification](/code#testing-and-verification), and describe behavior and validation in the pull request. Contract changes require redeployment; UI reload does not update deployed bytecode. See the repository `LICENSE` and dependency licenses for licensing information; IBM Plex Serif Medium is distributed under SIL OFL 1.1 (`public/fonts/OFL.txt`).
+The remote deployment scripts target a historical Aztec 5.2.0 Alpha profile. Network compatibility and the full flow need review and testing before deployment.
